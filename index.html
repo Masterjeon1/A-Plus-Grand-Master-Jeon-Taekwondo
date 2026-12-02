@@ -64,6 +64,9 @@
          .promo-card { background: linear-gradient(145deg, #ffffff 0%, var(--light) 100%); border: 2px solid var(--secondary); border-radius: 10px; padding: 25px; box-shadow: 0 8px 25px rgba(var(--navy-rgb), 0.1); transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease; }
          .promo-card:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(var(--secondary-rgb), 0.2); }
          .promo-tag { display: inline-block; background: linear-gradient(135deg, var(--secondary) 0%, var(--navy) 100%); color: white; font-size: 0.78rem; font-weight: bold; text-transform: uppercase; padding: 7px 12px; border-radius: 12px; margin-bottom: 12px; }
+         .offer-counter { display: flex; align-items: center; gap: 12px; margin: 18px 0; padding: 14px; border: 1px solid var(--gold); border-radius: 10px; background: var(--gold-light); color: var(--navy); }
+         .offer-counter-number { display: grid; flex: 0 0 54px; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: var(--navy); color: var(--gold-light); font-size: 1.75rem; font-weight: 800; }
+         .offer-counter-label { font-weight: 700; line-height: 1.3; }
          .news-card { background: var(--card-shine); border: 1px solid var(--border); border-left: 5px solid var(--secondary); border-radius: 10px; padding: 25px; box-shadow: 0 6px 20px rgba(var(--navy-rgb), 0.08); transition: transform 0.25s ease; }
          .news-card:hover { transform: translateY(-3px); }
          .master-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 35px; align-items: center; }
@@ -221,7 +224,7 @@
         <div class="hero-copy">
             <p class="hero-eyebrow">Chester, NJ’s Premier Taekwondo Academy Since 2002</p>
             <h2>Build Unstoppable Confidence &amp; Razor-Sharp Focus.</h2>
-            <p>Train directly with 7th-Degree Black Belt Grand Master Jeon, former coach at Princeton University &amp; West Point. Experience our award-winning programs with a <strong>Free Trial Class</strong>, then enjoy 6 weeks of unlimited classes + a free uniform.</p>
+            <p>Train directly with 7th-Degree Black Belt Grand Master Jeon, former coach at Princeton University &amp; West Point. Experience our award-winning programs with a <strong>Free Trial Class</strong>, then enjoy 6 weeks of unlimited classes. The first 10 students will receive a free official taekwondo uniform.</p>
             <div class="hero-buttons">
                 <a href="#signup" class="btn">Sign Up For a Free Trial Class</a>
                 <a href="tel:9088797721" class="btn btn-outline">Call 908-879-7721</a>
@@ -334,7 +337,11 @@
                 <div class="promo-card">
                     <span class="promo-tag">🔥 New Student Special Offer</span>
                     <h3 style="color:var(--navy);">Free Trial Class + 6-Week Trial Program</h3>
-                    <p>Start with a complimentary <strong>Free Trial Class</strong>! Afterward, sign up for our <strong>6-Week Trial Program</strong> to receive a <strong>Free Official Taekwondo Uniform</strong> and <strong>Unlimited Classes</strong>.</p>
+                    <p>Start with a complimentary <strong>Free Trial Class</strong>! Afterward, sign up for our <strong>6-Week Trial Program</strong> with <strong>Unlimited Classes</strong>. The first 10 students will receive a free official taekwondo uniform.</p>
+                    <div class="offer-counter" role="status" aria-label="10 student spots remaining for a free official taekwondo uniform">
+                        <span class="offer-counter-number" aria-hidden="true">10</span>
+                        <span class="offer-counter-label">student spots remaining for a free official taekwondo uniform</span>
+                    </div>
                     <a href="#signup" class="btn" style="padding:10px 22px; font-size:0.85rem;">Start With a Free Trial Class</a>
                 </div>
                 <div class="promo-card">
@@ -364,7 +371,7 @@
                 </button>
                 <div class="unlimited-banner">
                     <h4 style="margin:0 0 6px 0; color:var(--gold-dark);">🥋 6-Week Trial Program &amp; Unlimited Classes</h4>
-                    <p style="margin:0; font-size:0.95rem;">Experience our dojang with a <strong>Free Trial Class</strong>! Enroll in our <strong>6-Week Trial Program</strong> afterward and receive a <strong>Free Uniform</strong> plus <strong>unlimited classes</strong>.</p>
+                    <p style="margin:0; font-size:0.95rem;">Experience our dojang with a <strong>Free Trial Class</strong>! Enroll in our <strong>6-Week Trial Program</strong> afterward for <strong>unlimited classes</strong>. The first 10 students will receive a free official taekwondo uniform.</p>
                 </div>
             </div>
             <div class="master-card">
