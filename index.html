@@ -67,6 +67,12 @@
          .offer-counter { display: flex; align-items: center; gap: 12px; margin: 18px 0; padding: 14px; border: 1px solid var(--gold); border-radius: 10px; background: var(--gold-light); color: var(--navy); }
          .offer-counter-number { display: grid; flex: 0 0 54px; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: var(--navy); color: var(--gold-light); font-size: 1.75rem; font-weight: 800; }
          .offer-counter-label { font-weight: 700; line-height: 1.3; }
+         .private-lesson-intro { max-width: 900px; margin: 0 auto 28px; color: var(--muted); text-align: center; }
+         .private-lesson-intro h3 { margin: 0 0 14px; color: var(--navy); font-size: clamp(1.35rem, 3vw, 1.75rem); }
+         .private-lesson-benefits { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; max-width: 1100px; margin: 0 auto; padding: 0; list-style: none; }
+         .private-lesson-benefits li { padding: 22px; border-radius: 10px; border-top: 4px solid var(--secondary); border-bottom: 2px solid var(--gold); background: var(--card-shine); box-shadow: 0 8px 22px rgba(var(--navy-rgb), 0.1); color: var(--muted); }
+         .private-lesson-benefits strong { display: block; margin-bottom: 8px; color: var(--navy); }
+         .private-lesson-cta { margin-top: 28px; text-align: center; }
          .news-card { background: var(--card-shine); border: 1px solid var(--border); border-left: 5px solid var(--secondary); border-radius: 10px; padding: 25px; box-shadow: 0 6px 20px rgba(var(--navy-rgb), 0.08); transition: transform 0.25s ease; }
          .news-card:hover { transform: translateY(-3px); }
          .master-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 35px; align-items: center; }
@@ -358,6 +364,28 @@
             </div>
         </section>
     </div>
+
+    <section id="private-lessons" class="section">
+        <div class="section-title">
+            <h2>1-on-1 Private Taekwondo Lessons</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="private-lesson-intro">
+            <h3>Personalized Instruction. Accelerated Progress. Undivided Attention.</h3>
+            <p>Every martial artist learns at their own pace and brings unique strengths and goals to the mat. Our 1-on-1 Private Taekwondo Lessons offer customized, individual instruction directly with Grand Master Jeon—giving students of all ages and belt levels the focused guidance needed to reach their full potential.</p>
+            <p>Whether you are stepping onto the mat for the very first time, preparing for an upcoming belt promotion, or sharpening advanced techniques, every session is built entirely around you.</p>
+        </div>
+        <h3 style="margin:0 0 18px; color:var(--navy); text-align:center;">Why Train 1-on-1 with Grand Master Jeon?</h3>
+        <ul class="private-lesson-benefits">
+            <li><strong>100% Customized Curriculum</strong>No one-size-fits-all routines. Every lesson is tailored to your personal goals, learning style, and current skill level.</li>
+            <li><strong>Master-Level Guidance &amp; Immediate Feedback</strong>Benefit from Grand Master Jeon’s direct supervision, real-time form corrections, and detailed technical breakdowns that are difficult to replicate in a large group setting.</li>
+            <li><strong>Faster Skill Progression</strong>Concentrated, one-on-one practice allows you to master kicks, poomsae (forms), sparring strategy, and self-defense fundamentals more efficiently.</li>
+            <li><strong>Flexible Scheduling</strong>Book sessions at times that fit seamlessly into your family’s busy routine.</li>
+        </ul>
+        <div class="private-lesson-cta">
+            <a href="#signup" class="btn">Inquire About Private Lessons</a>
+        </div>
+    </section>
 
     <section id="master" class="section">
         <div class="section-title">
