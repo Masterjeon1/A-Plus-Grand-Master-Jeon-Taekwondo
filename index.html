@@ -54,7 +54,7 @@
          @media (prefers-reduced-motion: reduce) { .award-banner::after { animation: none; } }
          .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 25px; }
          .program-grid { grid-auto-rows: 1fr; }
-         .program-grid > .card:first-child { grid-column: 1 / -1; justify-self: center; width: 100%; max-width: 400px; }
+         .program-grid > .card:first-child { display: flex; flex-direction: column; justify-content: center; }
          .instructor-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; list-style: none; padding: 0; margin: 0; }
          .instructor-list li { background: var(--card-shine); padding: 22px; border-radius: 10px; border-top: 4px solid var(--secondary); border-bottom: 2px solid var(--gold); box-shadow: 0 8px 22px rgba(var(--navy-rgb), 0.1); text-align: center; }
          .instructor-list h3 { margin: 0; color: var(--navy); }
