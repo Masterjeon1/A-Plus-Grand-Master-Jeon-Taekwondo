@@ -92,6 +92,7 @@
          .master-photo:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
          @media (prefers-reduced-motion: reduce) { .master-photo { transition: none; } }
          .card { background: var(--card-shine); padding: 28px; border-radius: 10px; box-shadow: 0 8px 22px rgba(var(--navy-rgb), 0.1); text-align: center; border-top: 4px solid var(--secondary); border-bottom: 2px solid var(--gold); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+         .grid-3 > #why-us, .grid-3 > #our-approach, .grid-3 > #our-dojang, .grid-3 > #our-curriculum { display: flex; flex-direction: column; justify-content: center; }
          .grid-3 .card:nth-child(3n+2) { border-top-color: var(--primary); background: linear-gradient(145deg, #ffffff, #fbe9e8); }
          .grid-3 .card:nth-child(3n) { border-top-color: var(--royal-blue); background: linear-gradient(145deg, #ffffff, #e1effa); }
          .card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(var(--secondary-rgb), 0.2); }
@@ -560,10 +561,6 @@
         </div>
 
         <div class="gallery-grid">
-            <div class="gallery-card">
-                <img src="20260917_184911.jpg" alt="Taekwondo students posing with practice staffs at the dojang">
-                <div class="gallery-caption">A Taekwondo Achievement at the Dojang</div>
-            </div>
             <div class="gallery-card">
                 <img src="IMG_20261122_192555.jpg" alt="Taekwondo athlete holding a gold medal and certificate at the 2025 International Kukkiwon Open Cup">
                 <div class="gallery-caption">Celebrating Gold at the 2025 International Kukkiwon Open Cup</div>
