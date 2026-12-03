@@ -36,6 +36,10 @@
          .badge-gold { background: var(--gold-shine); color: var(--navy); box-shadow: 0 4px 15px rgba(var(--gold-rgb), 0.45); border: 1px solid #fff; }
          .hero h2 { font-size: 2.7rem; margin: 0 0 15px 0; text-transform: uppercase; max-width: 860px; letter-spacing: 0.5px; }
          .hero p { font-size: 1.15rem; margin: 0 auto 28px; max-width: 680px; color: #fff; }
+         .hero .hero-credentials { margin-bottom: 22px; font-weight: 700; }
+         .hero-steps { display: grid; gap: 12px; max-width: 760px; margin: 0 auto 28px; padding: 0; list-style: none; text-align: left; }
+         .hero-steps li { padding: 14px 18px; border: 1px solid rgba(255,255,255,0.28); border-left: 4px solid var(--gold); border-radius: 6px; background: rgba(0,0,0,0.42); color: #fff; }
+         .hero-steps strong { display: block; margin-bottom: 3px; color: var(--gold-light); }
          .hero-buttons { display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; }
          .btn { background: var(--primary); color: white; padding: 14px 30px; text-decoration: none; border-radius: 6px; font-weight: bold; text-transform: uppercase; display: inline-block; border: 1px solid rgba(255,255,255,0.2); transition: all 0.25s ease; }
          .btn:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 8px 20px rgba(var(--primary-rgb), 0.35); }
@@ -254,8 +258,13 @@
     <section class="hero">
         <div class="hero-copy">
             <p class="hero-eyebrow">Chester, NJ’s Premier Taekwondo Academy Since 2002</p>
-            <h2>Build Unstoppable Confidence &amp; Razor-Sharp Focus.</h2>
-            <p>Train directly with 7th-Degree Black Belt Grand Master Jeon, former coach at Princeton University &amp; West Point. Experience our award-winning programs with a <strong>Free Trial Class</strong>, then enjoy 6 weeks of unlimited classes. The first 10 students will receive a free official taekwondo uniform.</p>
+            <h2>World-Class Kids, Teen &amp; Adult Taekwondo with Grand Master Jeon</h2>
+            <p class="hero-credentials">Led by 7th-Degree Black Belt | Former Coach at Princeton University &amp; West Point, U.S. Army Military Academy</p>
+            <ol class="hero-steps">
+                <li><strong>Step 1: Try a Free Class</strong>Experience a Free Trial Class at zero cost or obligation.</li>
+                <li><strong>Step 2: Join Our 6-Week Program</strong>Love it? Enroll in our 6-Week Unlimited Starter Program.</li>
+                <li><strong>Step 3: Claim Your Free Uniform</strong>Limited Offer: Be one of the first 10 new students to enroll and receive an Official Taekwondo Uniform FREE.</li>
+            </ol>
             <div class="hero-buttons">
                 <a href="#signup" class="btn">Sign Up For a Free Trial Class</a>
                 <a href="tel:9088797721" class="btn btn-outline">Call 908-879-7721</a>
