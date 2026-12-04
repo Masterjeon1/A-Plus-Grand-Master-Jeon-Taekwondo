@@ -65,15 +65,23 @@
 
 .hero-slide {
     flex: 0 0 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: min(288px, 30%);
     background: var(--navy-deep);
 }
 
 .hero-slide-image {
-    width: calc(100% - min(288px, 30%));
+    display: block;
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
     height: 100%;
-    margin-left: auto;
-    background: center / contain no-repeat;
+    object-fit: contain;
     filter: brightness(1.08) contrast(1.05);
+    -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+    mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
 }
 
 .hero-slideshow::after {
