@@ -65,7 +65,7 @@
 
 .hero-slide {
     flex: 0 0 100%;
-    background: center 52% / cover no-repeat;
+    background: var(--navy-deep) center / contain no-repeat;
 }
 
 .hero-slideshow::after {
