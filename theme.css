@@ -40,12 +40,76 @@
     isolation: isolate;
     overflow: hidden;
     background-color: var(--navy-deep);
-    background-image: linear-gradient(rgba(4, 25, 27, 0.7), rgba(4, 18, 20, 0.78)), url("20260718_102113.jpg");
+    background-image: linear-gradient(rgba(4, 25, 27, 0.7), rgba(4, 18, 20, 0.78)), url("dad.jpg");
 }
 
 .hero > * {
     position: relative;
     z-index: 1;
+}
+
+.hero > .hero-slideshow {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.hero-slides {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.45s ease-in-out;
+}
+
+.hero-slide {
+    flex: 0 0 100%;
+    background: center 52% / cover no-repeat;
+}
+
+.hero-slideshow::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(7, 17, 18, 0.88) 0%, rgba(7, 17, 18, 0.68) 48%, rgba(7, 17, 18, 0.24) 100%);
+}
+
+.hero-slideshow.is-flashing::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: rgba(255, 255, 255, 0.12);
+    animation: hero-flash 0.45s ease-out forwards;
+}
+
+@keyframes hero-flash {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+
+.hero-slideshow-toggle {
+    align-self: flex-end;
+    margin-top: 20px;
+    padding: 8px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 5px;
+    background: rgba(7, 17, 18, 0.8);
+    color: #fff;
+    font: inherit;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.hero-slideshow-toggle:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-slides { transition: none; }
+    .hero-slideshow.is-flashing::before { animation: none; display: none; }
 }
 
 .award-banner {
@@ -118,7 +182,7 @@ nav a:hover,
     min-height: min(660px, calc(100vh - 120px));
     padding: 80px clamp(24px, 8vw, 120px);
     align-items: flex-start;
-    background-image: linear-gradient(90deg, rgba(7, 17, 18, 0.88) 0%, rgba(7, 17, 18, 0.68) 48%, rgba(7, 17, 18, 0.24) 100%), url("20260718_102113.jpg");
+    background-image: linear-gradient(90deg, rgba(7, 17, 18, 0.88) 0%, rgba(7, 17, 18, 0.68) 48%, rgba(7, 17, 18, 0.24) 100%), url("dad.jpg");
     background-position: center 52%;
     text-align: left;
 }

@@ -28,7 +28,7 @@
          nav .nav-dropdown-menu a:hover, nav .nav-dropdown-menu a:focus-visible { background: var(--light-accent); color: var(--royal-blue); text-shadow: none; outline: none; }
          .nav-cta { background: var(--primary); padding: 8px 15px; border-radius: 6px; color: white !important; box-shadow: 0 4px 12px rgba(var(--primary-rgb), 0.25); border: 1px solid rgba(var(--gold-rgb), 0.5); }
          .nav-cta:hover { background: var(--primary-dark); transform: translateY(-1px); }
-         .hero { background-color: #263a32; background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("20260718_102113.jpg"); background-position: center; background-size: cover; background-repeat: no-repeat; min-height: 620px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 80px 20px 70px; text-align: center; }
+         .hero { background-color: #263a32; background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("dad.jpg"); background-position: center; background-size: cover; background-repeat: no-repeat; min-height: 620px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 80px 20px 70px; text-align: center; }
          .hero-copy { width: 100%; max-width: 860px; margin: 0 auto; color: #fff; text-align: center; }
          .hero-badges { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-bottom: 18px; }
          .hero .hero-eyebrow { display: inline-block; margin: 0 auto 16px; padding: 9px 18px; border: 1px solid var(--gold-light); border-radius: 999px; background: rgba(0, 0, 0, 0.75); color: var(--gold-light); font-size: 1rem; font-weight: 700; letter-spacing: 1px; }
@@ -257,6 +257,17 @@
     </header>
 
     <section class="hero">
+        <div class="hero-slideshow" aria-hidden="true">
+            <div class="hero-slides">
+                <div class="hero-slide" style="background-image: url('dad.jpg')"></div>
+                <div class="hero-slide" style="background-image: url('20260718_102113.jpg')"></div>
+                <div class="hero-slide" style="background-image: url('17861804_1512677362084192_6781998400995938239_n.jpg')"></div>
+                <div class="hero-slide" style="background-image: url('2023-08-1912536.jpg')"></div>
+                <div class="hero-slide" style="background-image: url('20260718_102113.jpg')"></div>
+                <div class="hero-slide" style="background-image: url('3.webp')"></div>
+                <div class="hero-slide" style="background-image: url('dad.jpg')"></div>
+            </div>
+        </div>
         <div class="hero-copy">
             <p class="hero-eyebrow">Chester, NJ’s Premier Taekwondo Academy Since 2002</p>
             <h2>Build Unstoppable Confidence &amp; Razor-Sharp Focus.</h2>
@@ -272,6 +283,7 @@
                 <a href="tel:9088797721" class="btn btn-outline">Call 908-879-7721</a>
             </div>
         </div>
+        <button class="hero-slideshow-toggle" type="button" hidden>Pause slideshow</button>
     </section>
 
     <section class="section" aria-labelledby="introduction-title">
@@ -932,6 +944,61 @@
     </div>
     <script>
         (() => {
+            const slideshow = document.querySelector('.hero-slideshow');
+            const slides = slideshow.querySelector('.hero-slides');
+            const slideshowToggle = document.querySelector('.hero-slideshow-toggle');
+            const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+            let slideIndex = 0;
+            let slideshowTimer;
+            let slideshowPaused = false;
+
+            function stopSlideshow() {
+                clearInterval(slideshowTimer);
+                slideshowTimer = null;
+                slideshowToggle.textContent = 'Play slideshow';
+            }
+
+            function startSlideshow() {
+                slideshowToggle.textContent = 'Pause slideshow';
+                slideshowTimer = setInterval(() => {
+                    slideIndex += 1;
+                    slides.style.transform = `translateX(-${slideIndex * 100}%)`;
+                    slideshow.classList.add('is-flashing');
+                }, 2000);
+            }
+
+            slides.addEventListener('transitionend', event => {
+                if (event.target === slides && event.propertyName === 'transform' && slideIndex === slides.children.length - 1) {
+                    slides.style.transition = 'none';
+                    slideIndex = 0;
+                    slides.style.transform = 'translateX(0)';
+                    slides.offsetWidth;
+                    slides.style.transition = '';
+                }
+            });
+            slideshow.addEventListener('animationend', () => slideshow.classList.remove('is-flashing'));
+            slideshowToggle.addEventListener('click', () => {
+                slideshowPaused = !slideshowPaused;
+                if (slideshowPaused) stopSlideshow();
+                else startSlideshow();
+            });
+            function updateSlideshowMotion() {
+                if (reducedMotion.matches) {
+                    stopSlideshow();
+                    slideshow.classList.remove('is-flashing');
+                    if (slideIndex === slides.children.length - 1) {
+                        slideIndex = 0;
+                        slides.style.transform = 'translateX(0)';
+                    }
+                    slideshowToggle.hidden = true;
+                } else {
+                    slideshowToggle.hidden = false;
+                    if (!slideshowPaused && !slideshowTimer) startSlideshow();
+                }
+            }
+            reducedMotion.addEventListener('change', updateSlideshowMotion);
+            updateSlideshowMotion();
+
             const masterPhoto = document.querySelector('.master-photo');
             masterPhoto.addEventListener('click', () => {
                 masterPhoto.setAttribute('aria-pressed', masterPhoto.getAttribute('aria-pressed') === 'false' ? 'true' : 'false');
