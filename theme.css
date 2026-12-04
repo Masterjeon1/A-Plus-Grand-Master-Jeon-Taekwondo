@@ -65,7 +65,7 @@
 
 .hero-slide {
     flex: 0 0 100%;
-    background: var(--navy-deep) right center / contain no-repeat;
+    background: var(--navy-deep) center / contain no-repeat;
     filter: brightness(1.05) contrast(1.04);
 }
 
