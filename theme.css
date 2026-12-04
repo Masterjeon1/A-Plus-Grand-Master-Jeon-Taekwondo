@@ -68,17 +68,6 @@
     background: var(--navy-deep) center / contain no-repeat;
 }
 
-.hero-slide--dad {
-    display: grid;
-    place-items: center;
-}
-
-.hero-dad-photo {
-    width: 50%;
-    height: 50%;
-    background: url("dad.jpg") center / contain no-repeat;
-}
-
 .hero-slideshow::after {
     content: "";
     position: absolute;
