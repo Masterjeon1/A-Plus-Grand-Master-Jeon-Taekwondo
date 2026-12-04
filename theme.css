@@ -65,15 +65,21 @@
 
 .hero-slide {
     flex: 0 0 100%;
-    background: var(--navy-deep) center / contain no-repeat;
-    filter: brightness(1.05) contrast(1.04);
+    background: var(--navy-deep);
+}
+
+.hero-slide-image {
+    width: calc(100% - min(288px, 30%));
+    height: 100%;
+    background: center / contain no-repeat;
+    filter: brightness(1.08) contrast(1.05);
 }
 
 .hero-slideshow::after {
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(90deg, rgba(7, 17, 18, 0.78) 0%, rgba(7, 17, 18, 0.58) 48%, rgba(7, 17, 18, 0.18) 100%);
+    background: linear-gradient(90deg, rgba(7, 17, 18, 0.78), rgba(7, 17, 18, 0.05));
 }
 
 .hero-slideshow.is-flashing::before {
@@ -183,7 +189,7 @@ nav a:hover,
     min-height: min(612px, calc(100vh - 168px));
     padding: 56px clamp(24px, 8vw, 120px);
     align-items: flex-start;
-    background-image: linear-gradient(90deg, rgba(7, 17, 18, 0.78) 0%, rgba(7, 17, 18, 0.58) 48%, rgba(7, 17, 18, 0.18) 100%), url("dad.jpg");
+    background-image: linear-gradient(90deg, rgba(7, 17, 18, 0.78), rgba(7, 17, 18, 0.05)), url("dad.jpg");
     background-position: center 52%;
     text-align: left;
 }
