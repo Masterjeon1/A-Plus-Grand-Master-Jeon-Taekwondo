@@ -957,23 +957,31 @@
                 slideshowToggle.textContent = 'Play slideshow';
             }
 
-            function startSlideshow() {
-                slideshowToggle.textContent = 'Pause slideshow';
-                slideshowTimer = setInterval(() => {
-                    slideIndex += 1;
-                    slides.style.transform = `translateX(-${slideIndex * 100}%)`;
-                    slideshow.classList.add('is-flashing');
-                }, 2000);
+            function resetToStart() {
+                slides.style.transition = 'none';
+                slideIndex = 0;
+                slides.style.transform = 'translateX(0)';
+                slides.offsetWidth;
+                slides.style.transition = '';
             }
 
-            slides.addEventListener('transitionend', event => {
-                if (event.target === slides && event.propertyName === 'transform' && slideIndex === slides.children.length - 1) {
-                    slides.style.transition = 'none';
-                    slideIndex = 0;
-                    slides.style.transform = 'translateX(0)';
-                    slides.offsetWidth;
-                    slides.style.transition = '';
-                }
+            function advanceSlide() {
+                if (slideIndex >= slides.children.length - 1) resetToStart();
+                slideIndex += 1;
+                slides.style.transform = `translateX(-${slideIndex * 100}%)`;
+                slideshow.classList.add('is-flashing');
+            }
+
+            function startSlideshow() {
+                slideshowToggle.textContent = 'Pause slideshow';
+                clearInterval(slideshowTimer);
+                slideshowTimer = setInterval(advanceSlide, 2000);
+            }
+
+            document.addEventListener('visibilitychange', () => {
+                if (document.hidden) return;
+                if (slideIndex >= slides.children.length - 1) resetToStart();
+                if (!slideshowPaused && !reducedMotion.matches) startSlideshow();
             });
             slideshow.addEventListener('animationend', () => slideshow.classList.remove('is-flashing'));
             slideshowToggle.addEventListener('click', () => {
