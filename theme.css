@@ -71,6 +71,7 @@
 .hero-slide-image {
     width: calc(100% - min(288px, 30%));
     height: 100%;
+    margin-left: auto;
     background: center / contain no-repeat;
     filter: brightness(1.08) contrast(1.05);
 }
