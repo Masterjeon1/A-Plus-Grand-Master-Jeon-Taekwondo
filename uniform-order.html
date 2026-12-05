@@ -28,7 +28,8 @@
         .uniform-card { display: flex; height: 100%; flex-direction: column; align-items: center; padding: 16px; border: 2px solid var(--border); border-radius: 12px; text-align: center; transition: border-color 0.2s ease, box-shadow 0.2s ease; }
         .uniform-choice input:checked + .uniform-card { border-color: var(--royal-blue); box-shadow: 0 0 0 3px rgba(var(--royal-blue-rgb), 0.16); }
         .uniform-choice input:focus-visible + .uniform-card { outline: 3px solid var(--gold); outline-offset: 3px; }
-        .uniform-card svg { display: block; width: min(100%, 240px); height: 200px; margin-bottom: 10px; }
+        .uniform-card svg, .uniform-card img { display: block; width: min(100%, 240px); height: 200px; margin-bottom: 10px; }
+        .uniform-card img { object-fit: contain; }
         .uniform-card strong { color: var(--navy); font-size: 1.05rem; }
         .uniform-card p { margin: 6px 0 10px; color: var(--muted); font-size: 0.9rem; }
         .select-hint { margin-top: auto; color: var(--royal-blue); font-size: 0.85rem; font-weight: 700; }
@@ -124,12 +125,7 @@
                     <label class="uniform-choice">
                         <input type="radio" name="Uniform Style" value="Blue Uniform" required>
                         <span class="uniform-card">
-                            <svg viewBox="0 0 260 220" role="img" aria-label="Illustration of a blue Taekwondo uniform">
-                                <ellipse cx="130" cy="202" rx="77" ry="9" fill="#dbe4e6"/>
-                                <path d="M92 24 118 14l12 16 12-16 26 10 43 41-24 30-22-19v113H95V76L73 95 49 65z" fill="#2166b1" stroke="#17477b" stroke-width="3" stroke-linejoin="round"/>
-                                <path d="m118 14 12 16 12-16 13 5-15 44-10 14-10-14-15-44z" fill="#17477b" stroke="#123b67" stroke-width="2" stroke-linejoin="round"/>
-                                <path d="M96 115h68" stroke="#8eb8e5" stroke-width="2"/>
-                            </svg>
+                            <img src="mtu_lg1_2048x.avif" alt="Blue Taekwondo uniform">
                             <strong>Blue Uniform</strong>
                             <p>Blue Taekwondo uniform.</p>
                             <span class="select-hint">Select this style</span>
