@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Request an official dojang T-shirt from A Plus Grand Master Jeon Taekwondo.">
+    <title>Official Dojang T-Shirts | A Plus Grand Master Jeon Taekwondo</title>
+    <link rel="stylesheet" href="theme.css">
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; color: var(--text); background: var(--page-bg); font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; }
+        .order-header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px max(20px, calc((100% - 1040px) / 2)); background: var(--card-shine); border-bottom: 1px solid var(--border); }
+        .order-header a { color: var(--royal-blue); font-weight: 700; }
+        .order-header strong { color: var(--navy); font-size: 1.05rem; }
+        main { width: min(920px, calc(100% - 32px)); margin: 38px auto 64px; }
+        .intro, .order-form { padding: clamp(22px, 4vw, 36px); background: #fff; border: 1px solid var(--border); border-radius: 14px; box-shadow: 0 8px 24px rgba(var(--navy-rgb), 0.08); }
+        .intro { margin-bottom: 22px; text-align: center; }
+        h1 { margin: 0 0 12px; color: var(--navy); line-height: 1.2; font-size: clamp(1.7rem, 4vw, 2.4rem); }
+        .intro p { max-width: 680px; margin: 0 auto; color: var(--muted); }
+        fieldset { min-width: 0; margin: 0 0 26px; padding: 0; border: 0; }
+        legend { margin-bottom: 6px; color: var(--navy); font-size: 1.2rem; font-weight: 800; }
+        .field-help { margin: 0 0 14px; color: var(--muted); font-size: 0.9rem; }
+        .order-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+        .form-group { margin: 0 0 14px; }
+        .form-group label { display: block; margin-bottom: 5px; color: var(--navy); font-weight: 700; }
+        .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 11px 12px; border: 1px solid var(--border-accent); border-radius: 7px; background: #fff; color: var(--text); font: inherit; }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: 3px solid rgba(var(--royal-blue-rgb), 0.2); border-color: var(--royal-blue); }
+        .submit-button { width: 100%; padding: 13px 18px; border: 0; border-radius: 7px; background: var(--primary); color: #fff; font: inherit; font-weight: 800; cursor: pointer; }
+        .submit-button:hover { background: var(--primary-dark); }
+        .order-note { margin: 12px 0 0; color: var(--muted); font-size: 0.85rem; text-align: center; }
+        @media (max-width: 560px) { .order-header { align-items: flex-start; flex-direction: column; } .order-fields { grid-template-columns: 1fr; gap: 0; } }
+    </style>
+</head>
+<body>
+    <header class="order-header">
+        <strong>A Plus Grand Master Jeon Taekwondo</strong>
+        <a href="index.html#shop">← Back to Pro Shop</a>
+    </header>
+    <main>
+        <section class="intro">
+            <h1>Official Dojang T-Shirts</h1>
+            <p>Choose a regular or dri-fit T-shirt, color and size, then send us your order request.</p>
+        </section>
+
+        <form class="order-form" action="https://formsubmit.co/njchestertkd@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="Dojang T-Shirt Order Request - A Plus Taekwondo">
+            <input type="hidden" name="_captcha" value="false">
+            <fieldset>
+                <legend>1. Choose your T-shirt</legend>
+                <p class="field-help">Choose a color under the T-shirt type you want.</p>
+                <div class="order-fields">
+                    <div class="form-group">
+                        <label for="shirt-choice">T-shirt type and color *</label>
+                        <select id="shirt-choice" name="T-Shirt Type and Color" required>
+                            <option value="" disabled selected>Choose a type and color</option>
+                            <optgroup label="Regular T-shirt">
+                                <option value="Regular - Black">Black</option>
+                                <option value="Regular - White">White</option>
+                                <option value="Regular - Red">Red</option>
+                                <option value="Regular - Blue">Blue</option>
+                                <option value="Regular - Navy Blue">Navy Blue</option>
+                            </optgroup>
+                            <optgroup label="Dri-fit T-shirt">
+                                <option value="Dri-fit - Black">Black</option>
+                                <option value="Dri-fit - Navy Blue">Navy Blue</option>
+                            </optgroup>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="shirt-size">T-shirt size *</label>
+                        <select id="shirt-size" name="T-Shirt Size" required>
+                            <option value="" disabled selected>Choose a size</option>
+                            <option>Child X-Small</option>
+                            <option>Child Small</option>
+                            <option>Child Medium</option>
+                            <option>Child Large</option>
+                            <option>Adult Small</option>
+                            <option>Adult Medium</option>
+                            <option>Adult Large</option>
+                            <option>Adult X-Large</option>
+                            <option>Adult XX-Large</option>
+                            <option>Adult XXX-Large</option>
+                        </select>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>2. Your order details</legend>
+                <div class="order-fields">
+                    <div class="form-group">
+                        <label for="customer-name">Name *</label>
+                        <input id="customer-name" type="text" name="Customer Name" autocomplete="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customer-email">Email address *</label>
+                        <input id="customer-email" type="email" name="Customer Email" autocomplete="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customer-phone">Phone number *</label>
+                        <input id="customer-phone" type="tel" name="Customer Phone" autocomplete="tel" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="order-notes">Additional notes</label>
+                    <textarea id="order-notes" name="Additional Notes" rows="3" placeholder="Quantity or other order details"></textarea>
+                </div>
+                <button class="submit-button" type="submit">Submit T-Shirt Order Request</button>
+                <p class="order-note">This sends an order request to njchestertkd@gmail.com. The Do-Jang will confirm availability and order details.</p>
+            </fieldset>
+        </form>
+    </main>
+</body>
+</html>
