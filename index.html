@@ -122,6 +122,8 @@
          .shop-item:hover { transform: translateY(-3px); box-shadow: 0 10px 25px rgba(var(--secondary-rgb), 0.18); }
          .shop-icon-box { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); color: white; height: 120px; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 2.2rem; }
          .shop-icon-box span { font-size: 0.78rem; text-transform: uppercase; margin-top: 6px; color: var(--gold-light); font-weight: bold; letter-spacing: 0.5px; }
+         .shop-color-gallery { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; padding: 8px; background: #fff; }
+         .shop-color-gallery img { display: block; width: 100%; height: 92px; object-fit: contain; border: 1px solid var(--border); border-radius: 4px; }
          .shop-btn { display: inline-block; padding: 9px 18px; background: linear-gradient(135deg, var(--royal-blue) 0%, var(--secondary) 100%); color: white; text-decoration: none; border-radius: 5px; font-size: 0.8rem; font-weight: bold; text-transform: uppercase; }
          .shop-btn:hover { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); }
          .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 15px; }
@@ -572,10 +574,16 @@
                     </div>
                 </div>
                 <div class="shop-item">
-                    <div class="shop-icon-box">🧥<span>Outerwear</span></div>
+                    <div class="shop-color-gallery" aria-label="High-quality jacket color options">
+                        <img src="Navy.avif" alt="Navy jacket">
+                        <img src="Red.avif" alt="Red jacket">
+                        <img src="Black.avif" alt="Black jacket">
+                        <img src="Dark%20Blue.avif" alt="Dark blue jacket">
+                        <img src="Red%20Cat.avif" alt="Red Cat jacket">
+                    </div>
                     <div style="padding:18px;">
                         <h3 style="color:var(--navy);">Team Hoodies &amp; Jackets</h3>
-                        <p style="font-size:0.9rem; color:var(--muted);">Warm pullover hoodies and high-quality navy zip-up jackets for cold NJ mornings and tournament travel.</p>
+                        <p style="font-size:0.9rem; color:var(--muted);">Warm hoodies and high-quality zip-up jackets, available in five colors.</p>
                         <a href="team-hoodies-jackets.html" class="shop-btn" target="_blank" rel="noopener noreferrer">Reserve / Inquire</a>
                     </div>
                 </div>

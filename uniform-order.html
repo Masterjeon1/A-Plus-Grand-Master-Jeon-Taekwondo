@@ -38,8 +38,8 @@
         .order-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
         .form-group { margin: 0 0 14px; }
         .form-group label { display: block; margin-bottom: 5px; color: var(--navy); font-weight: 700; }
-        .form-group input, .form-group textarea { width: 100%; padding: 11px 12px; border: 1px solid var(--border-accent); border-radius: 7px; background: #fff; color: var(--text); font: inherit; }
-        .form-group input:focus, .form-group textarea:focus { outline: 3px solid rgba(var(--royal-blue-rgb), 0.2); border-color: var(--royal-blue); }
+        .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 11px 12px; border: 1px solid var(--border-accent); border-radius: 7px; background: #fff; color: var(--text); font: inherit; }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: 3px solid rgba(var(--royal-blue-rgb), 0.2); border-color: var(--royal-blue); }
         .submit-button { width: 100%; padding: 13px 18px; border: 0; border-radius: 7px; background: var(--primary); color: #fff; font: inherit; font-weight: 800; cursor: pointer; }
         .submit-button:hover { background: var(--primary-dark); }
         .order-note { margin: 12px 0 0; color: var(--muted); font-size: 0.85rem; text-align: center; }
@@ -181,7 +181,20 @@
                     </div>
                     <div class="form-group">
                         <label for="uniform-size">Uniform size *</label>
-                        <input id="uniform-size" type="text" name="Uniform Size" placeholder="Youth or adult size" required>
+                        <select id="uniform-size" name="Uniform Size" required>
+                            <option value="" disabled selected>Choose a size</option>
+                            <option value="0000">0000</option>
+                            <option value="000">000</option>
+                            <option value="00">00</option>
+                            <option value="0">0</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                            <option value="7">7</option>
+                        </select>
                     </div>
                     <div class="form-group">
                         <label for="customer-email">Email address *</label>

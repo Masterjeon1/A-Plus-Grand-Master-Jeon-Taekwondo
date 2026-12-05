@@ -27,7 +27,16 @@
         .product-card { display: flex; height: 100%; flex-direction: column; align-items: center; padding: 16px; border: 2px solid var(--border); border-radius: 12px; text-align: center; transition: border-color 0.2s ease, box-shadow 0.2s ease; }
         .product-choice input:checked + .product-card { border-color: var(--royal-blue); box-shadow: 0 0 0 3px rgba(var(--royal-blue-rgb), 0.16); }
         .product-choice input:focus-visible + .product-card { outline: 3px solid var(--gold); outline-offset: 3px; }
-        .product-card img { display: block; width: min(100%, 340px); height: 280px; margin-bottom: 10px; object-fit: contain; }
+        .product-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; gap: 10px; margin-bottom: 10px; }
+        .product-gallery.single-image { grid-template-columns: minmax(0, 340px); justify-content: center; }
+        .product-gallery img { display: block; width: 100%; height: 280px; object-fit: contain; background: #fff; border: 1px solid var(--border); border-radius: 8px; }
+        .color-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+        .color-choice { position: relative; cursor: pointer; }
+        .color-choice input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+        .color-card { display: flex; height: 100%; flex-direction: column; align-items: center; gap: 5px; padding: 7px; border: 2px solid var(--border); border-radius: 8px; color: var(--navy); font-size: 0.82rem; font-weight: 700; text-align: center; }
+        .color-card img { display: block; width: 100%; height: 100px; object-fit: contain; }
+        .color-choice input:checked + .color-card { border-color: var(--royal-blue); box-shadow: 0 0 0 3px rgba(var(--royal-blue-rgb), 0.16); }
+        .color-choice input:focus-visible + .color-card { outline: 3px solid var(--gold); outline-offset: 3px; }
         .product-card strong { color: var(--navy); font-size: 1.05rem; }
         .product-card p { margin: 6px 0 10px; color: var(--muted); font-size: 0.9rem; }
         .select-hint { margin-top: auto; color: rgb(153, 0, 255); font-size: 0.85rem; font-weight: 700; }
@@ -35,12 +44,12 @@
         .order-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
         .form-group { margin: 0 0 14px; }
         .form-group label { display: block; margin-bottom: 5px; color: var(--navy); font-weight: 700; }
-        .form-group input, .form-group textarea { width: 100%; padding: 11px 12px; border: 1px solid var(--border-accent); border-radius: 7px; background: #fff; color: var(--text); font: inherit; }
-        .form-group input:focus, .form-group textarea:focus { outline: 3px solid rgba(var(--royal-blue-rgb), 0.2); border-color: var(--royal-blue); }
+        .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 11px 12px; border: 1px solid var(--border-accent); border-radius: 7px; background: #fff; color: var(--text); font: inherit; }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: 3px solid rgba(var(--royal-blue-rgb), 0.2); border-color: var(--royal-blue); }
         .submit-button { width: 100%; padding: 13px 18px; border: 0; border-radius: 7px; background: var(--primary); color: #fff; font: inherit; font-weight: 800; cursor: pointer; }
         .submit-button:hover { background: var(--primary-dark); }
         .order-note { margin: 12px 0 0; color: var(--muted); font-size: 0.85rem; text-align: center; }
-        @media (max-width: 560px) { .order-header { align-items: flex-start; flex-direction: column; } .order-fields { grid-template-columns: 1fr; gap: 0; } }
+        @media (max-width: 560px) { .order-header { align-items: flex-start; flex-direction: column; } .order-fields { grid-template-columns: 1fr; gap: 0; } .product-gallery { grid-template-columns: 1fr; } .product-gallery img { height: 240px; } .color-card img { height: 80px; } }
         @media (prefers-reduced-motion: reduce) { .product-card { transition: none; } }
     </style>
 </head>
@@ -52,7 +61,7 @@
     <main>
         <section class="intro">
             <h1>Team Hoodies &amp; Jackets</h1>
-            <p>Request the High-quality Jacket (Navy) by selecting it below and providing your size and contact details.</p>
+            <p>Choose your jacket color, then provide your size and contact details to send an order request.</p>
         </section>
 
         <form class="order-form" action="https://formsubmit.co/njchestertkd@gmail.com" method="POST">
@@ -63,11 +72,14 @@
                 <p class="field-help">Select the jacket to include it in your order request.</p>
                 <div class="product-options">
                     <label class="product-choice">
-                        <input type="radio" name="Product" value="High-quality Jacket (Navy)" required>
+                        <input type="radio" name="Product" value="High-quality Jacket" required>
                         <span class="product-card">
-                            <img src="mtwbn_main_300x.avif" alt="High-quality navy team jacket">
-                            <strong>High-quality Jacket (Navy)</strong>
-                            <p>Navy zip-up jacket for training and tournament travel.</p>
+                            <span class="product-gallery">
+                                <img id="jacket-color-image" src="Navy.avif" alt="High-quality navy team jacket">
+                                <img id="jacket-detail-image" src="mtwbn_lg2_300x.webp" alt="Navy team jacket detail view">
+                            </span>
+                            <strong>High-quality Jacket</strong>
+                            <p>Zip-up jacket for training and tournament travel.</p>
                             <span class="select-hint">Select this product</span>
                         </span>
                     </label>
@@ -75,15 +87,54 @@
             </fieldset>
 
             <fieldset>
-                <legend>2. Your order details</legend>
+                <legend>2. Choose a color *</legend>
+                <p class="field-help">Choose the color you want. The main product image updates to match.</p>
+                <div class="color-options">
+                    <label class="color-choice">
+                        <input type="radio" name="Jacket Color" value="Navy" data-image="Navy.avif" checked required>
+                        <span class="color-card"><img src="Navy.avif" alt=""><span>Navy</span></span>
+                    </label>
+                    <label class="color-choice">
+                        <input type="radio" name="Jacket Color" value="Red" data-image="Red.avif" required>
+                        <span class="color-card"><img src="Red.avif" alt=""><span>Red</span></span>
+                    </label>
+                    <label class="color-choice">
+                        <input type="radio" name="Jacket Color" value="Black" data-image="Black.avif" required>
+                        <span class="color-card"><img src="Black.avif" alt=""><span>Black</span></span>
+                    </label>
+                    <label class="color-choice">
+                        <input type="radio" name="Jacket Color" value="Dark Blue" data-image="Dark Blue.avif" required>
+                        <span class="color-card"><img src="Dark Blue.avif" alt=""><span>Dark Blue</span></span>
+                    </label>
+                    <label class="color-choice">
+                        <input type="radio" name="Jacket Color" value="Red Cat" data-image="Red Cat.avif" required>
+                        <span class="color-card"><img src="Red Cat.avif" alt=""><span>Red Cat</span></span>
+                    </label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>3. Your order details</legend>
                 <div class="order-fields">
                     <div class="form-group">
                         <label for="customer-name">Name *</label>
                         <input id="customer-name" type="text" name="Customer Name" autocomplete="name" required>
                     </div>
                     <div class="form-group">
-                        <label for="product-size">Size *</label>
-                        <input id="product-size" type="text" name="Product Size" placeholder="Youth or adult size" required>
+                        <label for="product-size">Jacket size *</label>
+                        <select id="product-size" name="Product Size" required>
+                            <option value="" disabled selected>Choose a size</option>
+                            <option value="000">000</option>
+                            <option value="00">00</option>
+                            <option value="0">0</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                            <option value="7">7</option>
+                        </select>
                     </div>
                     <div class="form-group">
                         <label for="customer-email">Email address *</label>
@@ -103,5 +154,18 @@
             </fieldset>
         </form>
     </main>
+    <script>
+        const jacketColorImage = document.getElementById("jacket-color-image");
+        const jacketDetailImage = document.getElementById("jacket-detail-image");
+        const productGallery = document.querySelector(".product-gallery");
+        document.querySelectorAll('input[name="Jacket Color"]').forEach((input) => {
+            input.addEventListener("change", () => {
+                jacketColorImage.src = input.dataset.image;
+                jacketColorImage.alt = `High-quality ${input.value.toLowerCase()} team jacket`;
+                jacketDetailImage.hidden = input.value !== "Navy";
+                productGallery.classList.toggle("single-image", input.value !== "Navy");
+            });
+        });
+    </script>
 </body>
 </html>
