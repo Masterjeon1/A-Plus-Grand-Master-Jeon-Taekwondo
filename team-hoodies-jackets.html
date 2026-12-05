@@ -31,10 +31,12 @@
         .product-gallery.single-image { grid-template-columns: minmax(0, 340px); justify-content: center; }
         .product-gallery img { display: block; width: 100%; height: 280px; object-fit: contain; background: #fff; border: 1px solid var(--border); border-radius: 8px; }
         .color-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
-        .color-choice { position: relative; cursor: pointer; }
+        .color-choice { position: relative; z-index: 0; cursor: pointer; }
+        .color-choice:hover, .color-choice:focus-within { z-index: 2; }
         .color-choice input { position: absolute; width: 1px; height: 1px; opacity: 0; }
         .color-card { display: flex; height: 100%; flex-direction: column; align-items: center; gap: 5px; padding: 7px; border: 2px solid var(--border); border-radius: 8px; color: var(--navy); font-size: 0.82rem; font-weight: 700; text-align: center; }
-        .color-card img { display: block; width: 100%; height: 100px; object-fit: contain; }
+        .color-card img { display: block; width: 100%; height: 100px; object-fit: contain; transition: transform 0.2s ease; }
+        .color-choice:hover .color-card img, .color-choice:focus-within .color-card img { position: relative; z-index: 1; transform: scale(1.6); background: #fff; border-radius: 4px; box-shadow: 0 6px 20px rgba(var(--navy-rgb), 0.2); }
         .color-choice input:checked + .color-card { border-color: var(--royal-blue); box-shadow: 0 0 0 3px rgba(var(--royal-blue-rgb), 0.16); }
         .color-choice input:focus-visible + .color-card { outline: 3px solid var(--gold); outline-offset: 3px; }
         .product-card strong { color: var(--navy); font-size: 1.05rem; }
@@ -50,7 +52,7 @@
         .submit-button:hover { background: var(--primary-dark); }
         .order-note { margin: 12px 0 0; color: var(--muted); font-size: 0.85rem; text-align: center; }
         @media (max-width: 560px) { .order-header { align-items: flex-start; flex-direction: column; } .order-fields { grid-template-columns: 1fr; gap: 0; } .product-gallery { grid-template-columns: 1fr; } .product-gallery img { height: 240px; } .color-card img { height: 80px; } }
-        @media (prefers-reduced-motion: reduce) { .product-card { transition: none; } }
+        @media (prefers-reduced-motion: reduce) { .product-card, .color-card img { transition: none; } }
     </style>
 </head>
 <body>
