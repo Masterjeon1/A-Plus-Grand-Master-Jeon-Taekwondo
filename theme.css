@@ -40,7 +40,7 @@
     isolation: isolate;
     overflow: hidden;
     background-color: var(--navy-deep);
-    background-image: linear-gradient(rgba(4, 25, 27, 0.7), rgba(4, 18, 20, 0.78)), url("dad.jpg");
+    background-image: linear-gradient(rgba(4, 25, 27, 0.7), rgba(4, 18, 20, 0.78)), url("dad-hero.svg");
 }
 
 .hero > * {
@@ -82,6 +82,13 @@
     filter: brightness(1.08) contrast(1.05);
     -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
     mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+
+.hero-slide-dad .hero-slide-image {
+    max-width: none;
+    max-height: none;
+    height: 200%;
+    transform: translateY(15%);
 }
 
 .hero-slideshow::after {
@@ -198,8 +205,9 @@ nav a:hover,
     min-height: min(612px, calc(100vh - 168px));
     padding: 56px clamp(24px, 8vw, 120px);
     align-items: flex-start;
-    background-image: linear-gradient(90deg, rgba(7, 17, 18, 0.78), rgba(7, 17, 18, 0.05)), url("dad.jpg");
-    background-position: center 52%;
+    background-image: linear-gradient(90deg, rgba(7, 17, 18, 0.78), rgba(7, 17, 18, 0.05)), url("dad-hero.svg");
+    background-size: auto, auto 200%;
+    background-position: center, center 20%;
     text-align: left;
 }
 
