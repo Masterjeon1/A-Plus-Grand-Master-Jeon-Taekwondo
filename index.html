@@ -109,6 +109,13 @@
          .about-grid > .card { display: flex; flex-direction: column; justify-content: center; }
          #about .about-grid > .card, #programs .program-grid > .card { text-align: center; }
          .about-grid > #why-us, .about-grid > #our-approach, .about-grid > #our-dojang, .about-grid > #our-curriculum, .about-grid > #our-instructor, .about-grid > #leadership-program { display: block; }
+         #why-us > summary { position: relative; padding-bottom: 24px; cursor: pointer; list-style: none; }
+         #why-us > summary::-webkit-details-marker { display: none; }
+         #why-us > summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
+         #why-us > summary::after { content: "⌄"; position: absolute; bottom: -4px; left: 50%; font-size: 1.6rem; line-height: 1; transform: translateX(-50%); transition: transform 0.2s ease; }
+         #why-us[open] > summary::after { transform: translateX(-50%) rotate(180deg); }
+         #why-us > summary p { margin: 0; }
+         #why-us .why-us-description { margin: 18px 0 0; }
          .grid-3 .card:nth-child(3n+2) { border-top-color: var(--primary); background: linear-gradient(145deg, #ffffff, #fbe9e8); }
          .grid-3 .card:nth-child(3n) { border-top-color: var(--royal-blue); background: linear-gradient(145deg, #ffffff, #e1effa); }
          .card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(var(--secondary-rgb), 0.2); }
@@ -312,10 +319,13 @@
         </div>
         <div class="award-banner">Selected "Top 10 Best Taekwondo Schools in NJ"</div>
         <div class="grid-3 about-grid">
-            <div class="card" id="why-us">
-                <h3>Why Us?</h3>
-                <p>As a parent, you want more than an after-school activity—you want a safe, positive environment where your child can grow into a confident, respectful individual. Serving the Chester community since 2002, we've helped local families build a strong foundation for life for over two decades. Your child will learn from Grand Master Jeon, a 7th-degree black belt who has trained teams at Princeton University and the West Point U.S. Army Military Academy and served as Head Coach of the New Jersey State National Championships Team. He combines world-class martial arts instruction with a patient, encouraging approach for kids of all ages and abilities.</p>
-            </div>
+            <details class="card" id="why-us">
+                <summary>
+                    <h3>Why Us?</h3>
+                    <p>As a parent, you want more than an after-school activity.</p>
+                </summary>
+                <p class="why-us-description">You want a safe, positive environment where your child can grow into a confident, respectful individual. Serving the Chester community since 2002, we've helped local families build a strong foundation for life for over two decades. Your child will learn from Grand Master Jeon, a 7th-degree black belt who has trained teams at Princeton University and the West Point U.S. Army Military Academy and served as Head Coach of the New Jersey State National Championships Team. He combines world-class martial arts instruction with a patient, encouraging approach for kids of all ages and abilities.</p>
+            </details>
             <div class="card" id="our-approach">
                 <h3>Our Approach</h3>
                 <p>We believe true martial arts training shapes the mind just as much as the body. Rather than focusing solely on kicks and punches, our age-appropriate curriculum integrates cognitive-behavioral principles that help children build razor-sharp focus, emotional resilience, and unshakeable self-esteem. We teach our students to view mistakes as valuable stepping stones rather than failures, giving them the grit to overcome challenges in the classroom and at home. By fostering creativity and inspiring a genuine love for learning, we help every child unlock their full potential at their own pace.</p>
