@@ -109,13 +109,13 @@
          .about-grid > .card { display: flex; flex-direction: column; justify-content: center; }
          #about .about-grid > .card, #programs .program-grid > .card { text-align: center; }
          .about-grid > #why-us, .about-grid > #our-approach, .about-grid > #our-dojang, .about-grid > #our-curriculum, .about-grid > #our-instructor, .about-grid > #leadership-program { display: block; }
-         #why-us > summary { position: relative; padding-bottom: 24px; cursor: pointer; list-style: none; }
-         #why-us > summary::-webkit-details-marker { display: none; }
-         #why-us > summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
-         #why-us > summary::after { content: "⌄"; position: absolute; bottom: -4px; left: 50%; font-size: 1.6rem; line-height: 1; transform: translateX(-50%); transition: transform 0.2s ease; }
-         #why-us[open] > summary::after { transform: translateX(-50%) rotate(180deg); }
-         #why-us > summary p { margin: 0; }
-         #why-us .why-us-description { margin: 18px 0 0; }
+         .about-disclosure > summary { position: relative; padding-bottom: 24px; cursor: pointer; list-style: none; }
+         .about-disclosure > summary::-webkit-details-marker { display: none; }
+         .about-disclosure > summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
+         .about-disclosure > summary::after { content: "⌄"; position: absolute; bottom: -4px; left: 50%; font-size: 1.6rem; line-height: 1; transform: translateX(-50%); transition: transform 0.2s ease; }
+         .about-disclosure[open] > summary::after { transform: translateX(-50%) rotate(180deg); }
+         .about-disclosure > summary p { margin: 0; }
+         .about-disclosure .disclosure-description { margin: 18px 0 0; }
          .grid-3 .card:nth-child(3n+2) { border-top-color: var(--primary); background: linear-gradient(145deg, #ffffff, #fbe9e8); }
          .grid-3 .card:nth-child(3n) { border-top-color: var(--royal-blue); background: linear-gradient(145deg, #ffffff, #e1effa); }
          .card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(var(--secondary-rgb), 0.2); }
@@ -319,38 +319,53 @@
         </div>
         <div class="award-banner">Selected "Top 10 Best Taekwondo Schools in NJ"</div>
         <div class="grid-3 about-grid">
-            <details class="card" id="why-us">
+            <details class="card about-disclosure" id="why-us">
                 <summary>
                     <h3>Why Us?</h3>
                     <p>As a parent, you want more than an after-school activity.</p>
                 </summary>
                 <p class="why-us-description">You want a safe, positive environment where your child can grow into a confident, respectful individual. Serving the Chester community since 2002, we've helped local families build a strong foundation for life for over two decades. Your child will learn from Grand Master Jeon, a 7th-degree black belt who has trained teams at Princeton University and the West Point U.S. Army Military Academy and served as Head Coach of the New Jersey State National Championships Team. He combines world-class martial arts instruction with a patient, encouraging approach for kids of all ages and abilities.</p>
             </details>
-            <div class="card" id="our-approach">
-                <h3>Our Approach</h3>
-                <p>We believe true martial arts training shapes the mind just as much as the body. Rather than focusing solely on kicks and punches, our age-appropriate curriculum integrates cognitive-behavioral principles that help children build razor-sharp focus, emotional resilience, and unshakeable self-esteem. We teach our students to view mistakes as valuable stepping stones rather than failures, giving them the grit to overcome challenges in the classroom and at home. By fostering creativity and inspiring a genuine love for learning, we help every child unlock their full potential at their own pace.</p>
-            </div>
-            <div class="card" id="our-dojang">
-                <h3>Our Dojang</h3>
-                <p>Located right in the heart of Chester, NJ, for 25 years, our dojang is a warm, vibrant, and welcoming space where young children truly thrive. Walking into a new sport can feel intimidating, so we prioritize creating an uplifting atmosphere where every student feels safe, supported, and excited to step onto the mats. Our facility is built on mutual respect, positive energy, and community—making it a place where kids don't just learn martial arts; they nurture lasting friendships and grow together like family.</p>
-            </div>
-            <div class="card" id="our-curriculum">
-                <h3>Our Curriculum</h3>
-                <p>Our curriculum follows standards established by Kukkiwon, the World Headquarters for Taekwondo, and reflects the full scope of traditional training. Instruction includes philosophy, meditation, forms (poomsae), sparring, breaking, flexibility, leadership development, and overall fitness.</p>
+            <details class="card about-disclosure" id="our-approach">
+                <summary>
+                    <h3>Our Approach</h3>
+                    <p>We believe true martial arts training shapes the mind just as much as the body.</p>
+                </summary>
+                <p class="disclosure-description">Rather than focusing solely on kicks and punches, our age-appropriate curriculum integrates cognitive-behavioral principles that help children build razor-sharp focus, emotional resilience, and unshakeable self-esteem. We teach our students to view mistakes as valuable stepping stones rather than failures, giving them the grit to overcome challenges in the classroom and at home. By fostering creativity and inspiring a genuine love for learning, we help every child unlock their full potential at their own pace.</p>
+            </details>
+            <details class="card about-disclosure" id="our-dojang">
+                <summary>
+                    <h3>Our Dojang</h3>
+                    <p>Located right in the heart of Chester, NJ, for 25 years, our dojang is a warm, vibrant, and</p>
+                </summary>
+                <p class="disclosure-description">welcoming space where young children truly thrive. Walking into a new sport can feel intimidating, so we prioritize creating an uplifting atmosphere where every student feels safe, supported, and excited to step onto the mats. Our facility is built on mutual respect, positive energy, and community—making it a place where kids don't just learn martial arts; they nurture lasting friendships and grow together like family.</p>
+            </details>
+            <details class="card about-disclosure" id="our-curriculum">
+                <summary>
+                    <h3>Our Curriculum</h3>
+                    <p>Our curriculum follows standards established by Kukkiwon, the World Headquarters for Taekwondo</p>
+                </summary>
+                <p class="disclosure-description">and reflects the full scope of traditional training. Instruction includes philosophy, meditation, forms (poomsae), sparring, breaking, flexibility, leadership development, and overall fitness.</p>
                 <p>While grounded in tradition, our training also reflects the modern evolution of the sport. Through Grand Master Jeon's active involvement with both Kukkiwon and the World Taekwondo Federation, our instructors remain current with competition standards, techniques, and rules.</p>
-            </div>
-            <div class="card instructor-intro" id="our-instructor">
-                <h3>Our Instructor</h3>
-                <p>Our school is shaped by generations of practice, dedicated teaching, and a deep respect for the art of Taekwondo. Since our founding in 2002, we have been guided by a commitment to authentic lineage, thoughtful instruction, and the understanding that true growth takes time. As a family-run dojang, we take a personal approach to teaching and community—creating a welcoming environment where we know every student by name and support and guide them with intention throughout their martial arts journey.</p>
+            </details>
+            <details class="card instructor-intro about-disclosure" id="our-instructor">
+                <summary>
+                    <h3>Our Instructor</h3>
+                    <p>Our school is shaped by generations of practice, dedicated teaching, and a deep respect for the art of Taekwondo.</p>
+                </summary>
+                <p class="disclosure-description">Since our founding in 2002, we have been guided by a commitment to authentic lineage, thoughtful instruction, and the understanding that true growth takes time. As a family-run dojang, we take a personal approach to teaching and community—creating a welcoming environment where we know every student by name and support and guide them with intention throughout their martial arts journey.</p>
                 <p>Our instructors include Master James Pappas, Master Sydney P., Master Fuscaldo, Master Joseph Chan, and Master Kevin Doyle.</p>
                 <a href="#instructors" class="shop-btn">Meet Our Instructors</a>
-            </div>
-            <div class="card instructor-intro" id="leadership-program">
-                <h3>Leadership &amp; Mentorship Program</h3>
-                <p>Earning a black belt is not the finish line. It is the foundation for becoming a confident, compassionate leader in life. Guided directly by Grand Master Jeon, our Leadership &amp; Mentorship Program invites dedicated Black Belt students to step onto the mat alongside him—helping teach classes, supporting peers who need extra guidance, and setting a positive example for our color belts.</p>
+            </details>
+            <details class="card instructor-intro about-disclosure" id="leadership-program">
+                <summary>
+                    <h3>Leadership &amp; Mentorship Program</h3>
+                    <p>Earning a black belt is not the finish line. It is the foundation for becoming a confident, compassionate leader in life.</p>
+                </summary>
+                <p class="disclosure-description">Guided directly by Grand Master Jeon, our Leadership &amp; Mentorship Program invites dedicated Black Belt students to step onto the mat alongside him—helping teach classes, supporting peers who need extra guidance, and setting a positive example for our color belts.</p>
                 <p>We believe the strongest communities are built when students lift one another up. Watching our Black Belts give back to the next generation—with the same patience and care they received as white belts—is one of our school's proudest parts. In a world where kids are often pressured to follow the crowd, the poise, integrity, and kindness they build at our Chester dojang stay with them for school, college, and life.</p>
                 <a href="#black-belt-leaders" class="shop-btn">Meet Our Black Belt Leaders</a>
-            </div>
+            </details>
         </div>
     </section>
 
