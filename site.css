@@ -171,7 +171,6 @@
          .gallery-portrait { flex-direction: column; }
          .gallery-portrait img { flex: 1 1 0; min-height: 0; object-fit: contain; }
          .gallery-portrait img[src="Anabel%201.jpg"] { object-fit: cover; object-position: center top; }
-         .gallery-portrait:hover img { transform: none; }
          .gallery-caption {
              position: absolute;
              bottom: 0;
