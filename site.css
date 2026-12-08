@@ -141,6 +141,10 @@
          .shop-icon-box span { font-size: 0.78rem; text-transform: uppercase; margin-top: 6px; color: var(--gold-light); font-weight: bold; letter-spacing: 0.5px; }
          .shop-btn { display: inline-block; padding: 9px 18px; background: linear-gradient(135deg, var(--royal-blue) 0%, var(--secondary) 100%); color: white; text-decoration: none; border-radius: 5px; font-size: 0.8rem; font-weight: bold; text-transform: uppercase; }
          .shop-btn:hover { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); }
+         .instructor-card-group > .shop-btn,
+         .leadership-card-group > .shop-btn,
+         .instructor-card-group > .shop-btn:hover,
+         .leadership-card-group > .shop-btn:hover { background: #BE03FD; }
          .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 15px; }
          .gallery-card {
              position: relative;
