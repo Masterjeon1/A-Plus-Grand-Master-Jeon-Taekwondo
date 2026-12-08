@@ -182,7 +182,8 @@
              text-align: center;
              border-top: 1px solid rgba(var(--gold-rgb), 0.5);
          }
-         #gallery .gallery-grid > .gallery-card:hover .gallery-caption { visibility: hidden; }
+         #gallery .gallery-grid > .gallery-card:hover .gallery-caption,
+         #master .gallery-grid > .gallery-card:hover .gallery-caption { visibility: hidden; }
          .gallery-portrait .gallery-caption { position: static; width: 100%; }
          #gallery .gallery-grid > .gallery-portrait:hover .gallery-caption { visibility: visible; }
          .review-card { background: var(--card-shine); padding: 26px; border-radius: 16px; border: 1px solid var(--border-accent); box-shadow: 0 8px 24px rgba(var(--navy-rgb), 0.1); transition: transform 0.25s ease, border-color 0.25s ease; }
