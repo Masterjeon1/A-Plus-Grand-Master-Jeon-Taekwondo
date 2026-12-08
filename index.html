@@ -69,7 +69,8 @@
          .instructor-intro { display: flex; flex-direction: column; justify-content: center; align-items: center; }
          .instructor-intro p { align-self: stretch; }
          .instructor-intro .shop-btn { background: var(--primary); }
-         .about-grid > #our-instructor > .shop-btn { display: table; margin-left: auto; margin-right: auto; }
+         .instructor-card-group { display: flex; flex-direction: column; align-items: stretch; gap: 12px; }
+         .instructor-card-group > .shop-btn { display: table; margin-left: auto; margin-right: auto; }
          .about-grid > #leadership-program > .shop-btn { display: table; margin-left: auto; margin-right: auto; }
          .instructor-intro .shop-btn:hover { background: var(--primary-dark); }
          .leader-profile-photo { display: block; width: 140px; height: 140px; margin: 0 auto 14px; border-radius: 0; object-fit: cover; object-position: center top; }
@@ -110,7 +111,7 @@
          .about-grid { align-items: start; }
          #about .about-grid > .card, #programs .program-grid > .card { text-align: center; }
          .about-grid > #why-us, .about-grid > #our-approach, .about-grid > #our-dojang, .about-grid > #our-curriculum, .about-grid > #our-instructor, .about-grid > #leadership-program { display: block; }
-         #about .about-grid > .about-disclosure { padding: 0; overflow: hidden; text-align: left; }
+         #about .about-grid > .about-disclosure, #about .about-grid > .instructor-card-group > .about-disclosure { padding: 0; overflow: hidden; text-align: left; }
          .about-disclosure > summary { position: relative; display: flex; min-height: 148px; flex-direction: column; justify-content: center; padding: 24px 72px 24px 26px; background: linear-gradient(145deg, rgba(255,255,255,0.8), rgba(255,255,255,0.25)); cursor: pointer; list-style: none; }
          .about-disclosure > summary::-webkit-details-marker { display: none; }
          .about-disclosure > summary:focus-visible { outline: 3px solid var(--gold); outline-offset: -5px; }
@@ -366,16 +367,18 @@
                 <p class="disclosure-description">and reflects the full scope of traditional training. Instruction includes philosophy, meditation, forms (poomsae), sparring, breaking, flexibility, leadership development, and overall fitness.</p>
                 <p>While grounded in tradition, our training also reflects the modern evolution of the sport. Through Grand Master Jeon's active involvement with both Kukkiwon and the World Taekwondo Federation, our instructors remain current with competition standards, techniques, and rules.</p>
             </details>
-            <details class="card instructor-intro about-disclosure" id="our-instructor">
-                <summary>
-                    <h3>Our Instructor</h3>
-                    <p>Our school is shaped by generations of practice, dedicated teaching, and a deep respect for the art of Taekwondo.</p>
-                    <span class="disclosure-cta">More info — click here</span>
-                </summary>
-                <p class="disclosure-description">Since our founding in 2002, we have been guided by a commitment to authentic lineage, thoughtful instruction, and the understanding that true growth takes time. As a family-run dojang, we take a personal approach to teaching and community—creating a welcoming environment where we know every student by name and support and guide them with intention throughout their martial arts journey.</p>
-                <p>Our instructors include Master James Pappas, Master Sydney P., Master Fuscaldo, Master Joseph Chan, and Master Kevin Doyle.</p>
+            <div class="instructor-card-group">
+                <details class="card instructor-intro about-disclosure" id="our-instructor">
+                    <summary>
+                        <h3>Our Instructor</h3>
+                        <p>Our school is shaped by generations of practice, dedicated teaching, and a deep respect for the art of Taekwondo.</p>
+                        <span class="disclosure-cta">More info — click here</span>
+                    </summary>
+                    <p class="disclosure-description">Since our founding in 2002, we have been guided by a commitment to authentic lineage, thoughtful instruction, and the understanding that true growth takes time. As a family-run dojang, we take a personal approach to teaching and community—creating a welcoming environment where we know every student by name and support and guide them with intention throughout their martial arts journey.</p>
+                    <p>Our instructors include Master James Pappas, Master Sydney P., Master Fuscaldo, Master Joseph Chan, and Master Kevin Doyle.</p>
+                </details>
                 <a href="#instructors" class="shop-btn">Meet Our Instructors</a>
-            </details>
+            </div>
             <details class="card instructor-intro about-disclosure" id="leadership-program">
                 <summary>
                     <h3>Leadership &amp; Mentorship Program</h3>
