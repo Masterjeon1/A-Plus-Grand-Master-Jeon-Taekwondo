@@ -383,7 +383,7 @@ footer {
 
     .hero-slide-dad .hero-slide-image,
     .hero-slide:nth-child(2) .hero-slide-image {
-        transform: translateY(120px);
+        transform: translateY(200px);
     }
 
     .top-bar {
