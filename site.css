@@ -19,6 +19,7 @@
          .nav-dropdown summary:hover { color: var(--gold); }
          .nav-dropdown summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
          .nav-dropdown-menu { position: absolute; top: calc(100% + 10px); left: 0; z-index: 1001; display: grid; min-width: 220px; padding: 8px; background: #ffffff; border: 1px solid var(--border-accent); border-radius: 8px; box-shadow: 0 10px 24px rgba(var(--navy-rgb), 0.2); }
+         .nav-dropdown-menu::before { content: ""; position: absolute; left: 0; right: 0; top: -10px; height: 10px; }
          nav .nav-dropdown-menu a { display: block; padding: 9px 12px; color: var(--navy); border-radius: 5px; }
          nav .nav-dropdown-menu a:hover, nav .nav-dropdown-menu a:focus-visible { background: var(--light-accent); color: var(--royal-blue); text-shadow: none; outline: none; }
          .nav-cta { background: var(--primary); padding: 8px 15px; border-radius: 6px; color: white !important; box-shadow: 0 4px 12px rgba(var(--primary-rgb), 0.25); border: 1px solid rgba(var(--gold-rgb), 0.5); }

@@ -70,13 +70,34 @@
             });
 
             const aboutDropdown = document.querySelector('.nav-dropdown');
+            let aboutOpenedByHover = false;
+            aboutDropdown.addEventListener('pointerenter', event => {
+                if (event.pointerType === 'mouse' && !aboutDropdown.open) {
+                    aboutDropdown.open = true;
+                    aboutOpenedByHover = true;
+                }
+            });
+            aboutDropdown.addEventListener('pointerleave', event => {
+                if (event.pointerType === 'mouse' && aboutOpenedByHover && !aboutDropdown.contains(document.activeElement)) {
+                    aboutDropdown.open = false;
+                    aboutOpenedByHover = false;
+                }
+            });
+            aboutDropdown.addEventListener('focusout', event => {
+                if (aboutOpenedByHover && !aboutDropdown.contains(event.relatedTarget) && !aboutDropdown.matches(':hover')) {
+                    aboutDropdown.open = false;
+                    aboutOpenedByHover = false;
+                }
+            });
             document.addEventListener('click', event => {
                 if (!aboutDropdown.contains(event.target) || event.target.closest('.nav-dropdown-menu a')) {
                     aboutDropdown.open = false;
+                    aboutOpenedByHover = false;
                 }
             });
             window.addEventListener('scroll', () => {
                 aboutDropdown.open = false;
+                aboutOpenedByHover = false;
             }, { passive: true });
 
             const revealableSectionIds = new Set(['instructors', 'black-belt-leaders']);
