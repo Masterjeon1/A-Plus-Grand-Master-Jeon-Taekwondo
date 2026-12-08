@@ -1,239 +1,11 @@
+<!DOCTYPE html>
+<html lang="en">
 <head>
+    <title>A Plus Grand Master Jeon Taekwondo</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Since 2002, A Plus Grand Master Jeon Taekwondo in Chester, NJ has offered classes for kids, teens, and adults, private lessons, and a free trial.">
-        <style>
-         * { box-sizing: border-box; scroll-behavior: smooth; }
-         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; color: var(--text); line-height: 1.6; background: var(--page-bg); }
-         .top-bar { background: var(--navy); color: var(--light); font-size: 0.85rem; padding: 9px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; border-bottom: 1px solid rgba(255,255,255,0.1); }
-         .top-bar a { color: var(--light); text-decoration: none; font-weight: 600; }
-         .top-bar a:hover { text-shadow: 0 0 8px rgba(var(--gold-rgb), 0.7); }
-         header { background: var(--card-shine); color: var(--navy); padding: 0.9rem 1.5rem; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 20px rgba(var(--navy-rgb), 0.12); border-bottom: 1px solid var(--border); }
-         header h1 { margin: 0; font-size: 1.45rem; color: var(--navy); }
-         header h1 span { color: var(--primary); font-weight: 800; }
-         .brand-link { display: flex; flex-direction: inherit; align-items: center; gap: 12px; color: inherit; text-decoration: none; }
-         .brand-link:focus-visible { outline: 2px solid var(--primary); outline-offset: 4px; }
-         nav { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
-         nav a { color: var(--navy); text-decoration: none; font-weight: 600; font-size: 0.88rem; transition: all 0.25s ease; }
-         nav a:hover { color: var(--gold); text-shadow: 0 0 10px rgba(var(--gold-rgb), 0.7); }
-         .nav-dropdown { position: relative; }
-         .nav-dropdown summary { color: var(--navy); font-size: 0.88rem; font-weight: 600; cursor: pointer; list-style: none; }
-         .nav-dropdown summary::-webkit-details-marker { display: none; }
-         .nav-dropdown summary::after { content: "⌄"; display: inline-block; margin-left: 5px; transition: transform 0.2s ease; }
-         .nav-dropdown[open] summary::after { transform: rotate(180deg); }
-         .nav-dropdown summary:hover { color: var(--gold); }
-         .nav-dropdown summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
-         .nav-dropdown-menu { position: absolute; top: calc(100% + 10px); left: 0; z-index: 1001; display: grid; min-width: 220px; padding: 8px; background: #ffffff; border: 1px solid var(--border-accent); border-radius: 8px; box-shadow: 0 10px 24px rgba(var(--navy-rgb), 0.2); }
-         nav .nav-dropdown-menu a { display: block; padding: 9px 12px; color: var(--navy); border-radius: 5px; }
-         nav .nav-dropdown-menu a:hover, nav .nav-dropdown-menu a:focus-visible { background: var(--light-accent); color: var(--royal-blue); text-shadow: none; outline: none; }
-         .nav-cta { background: var(--primary); padding: 8px 15px; border-radius: 6px; color: white !important; box-shadow: 0 4px 12px rgba(var(--primary-rgb), 0.25); border: 1px solid rgba(var(--gold-rgb), 0.5); }
-         .nav-cta:hover { background: var(--primary-dark); transform: translateY(-1px); }
-         .hero { background-color: #263a32; background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("dad-hero.jpg"); background-position: center; background-size: auto 100%; background-repeat: no-repeat; min-height: 620px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 80px 20px 70px; text-align: center; }
-         .hero-copy { width: 100%; max-width: 860px; margin: 0 auto; color: #fff; text-align: center; }
-         .hero-badges { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-bottom: 18px; }
-         .hero .hero-eyebrow { display: inline-block; margin: 0 auto 16px; padding: 9px 18px; border: 1px solid var(--gold-light); border-radius: 999px; background: rgba(0, 0, 0, 0.75); color: var(--gold-light); font-size: 1rem; font-weight: 700; letter-spacing: 1px; }
-         .badge { background: var(--secondary); color: white; padding: 7px 18px; border-radius: 20px; font-size: 0.85rem; font-weight: bold; text-transform: uppercase; box-shadow: 0 4px 12px rgba(var(--secondary-rgb), 0.35); }
-         .badge-gold { background: var(--gold-shine); color: var(--navy); box-shadow: 0 4px 15px rgba(var(--gold-rgb), 0.45); border: 1px solid #fff; }
-         .hero h2 { font-size: 2.7rem; margin: 0 0 15px 0; text-transform: uppercase; max-width: 860px; letter-spacing: 0.5px; }
-         .hero p { font-size: 1.15rem; margin: 0 auto 28px; max-width: 680px; color: #fff; }
-         .hero .hero-program-title { margin-bottom: 8px; font-size: 1.4rem; font-weight: 700; }
-         .hero .hero-credentials { margin-bottom: 22px; font-size: 1rem; }
-         .hero-steps { display: grid; gap: 12px; max-width: 760px; margin: 0 auto 28px; padding: 0; list-style: none; text-align: left; }
-         .hero-steps li { padding: 14px 18px; border: 1px solid rgba(255,255,255,0.28); border-left: 4px solid var(--gold); border-radius: 6px; background: rgba(0,0,0,0.42); color: #fff; }
-         .hero-steps strong { display: block; margin-bottom: 3px; color: var(--gold-light); }
-         .hero-buttons { display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; }
-         .btn { background: var(--primary); color: white; padding: 14px 30px; text-decoration: none; border-radius: 6px; font-weight: bold; text-transform: uppercase; display: inline-block; border: 1px solid rgba(255,255,255,0.2); transition: all 0.25s ease; }
-         .btn:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 8px 20px rgba(var(--primary-rgb), 0.35); }
-         .btn-outline { background: rgba(255, 255, 255, 0.72); border: 2px solid var(--gold); color: var(--navy); box-shadow: 0 4px 15px rgba(var(--navy-rgb), 0.12); }
-         .btn-outline:hover { background: var(--gold-shine); color: var(--navy); }
-         .section { padding: 65px 20px; max-width: 1150px; margin: 0 auto; }
-         .bg-light { background: var(--light); }
-         .bg-dark { background: var(--navy-shine); color: var(--text); border-top: 2px solid var(--border-accent); border-bottom: 2px solid var(--border-accent); }
-         .section-title { text-align: center; margin-bottom: 40px; }
-         .section-title h2 { font-size: 2.15rem; margin: 0 0 10px 0; color: var(--navy); }
-         .bg-dark .section-title h2 { color: var(--navy); }
-         .section-title p { color: var(--muted); max-width: 680px; margin: 10px auto 0; }
-         .bg-dark .section-title p { color: var(--muted); }
-         .underline { width: 75px; height: 4px; background: linear-gradient(90deg, var(--primary), var(--royal-blue), var(--secondary), var(--gold)); margin: 0 auto; border-radius: 2px; box-shadow: 0 2px 6px rgba(var(--secondary-rgb), 0.2); }
-         .award-banner { position: relative; overflow: hidden; max-width: 850px; margin: 0 auto 30px; padding: 20px; border: 2px solid var(--gold); border-radius: 10px; background: linear-gradient(135deg, #f3e2b8, #fff8e6, #d6ad58); box-shadow: 0 8px 24px rgba(var(--gold-rgb), 0.3); color: var(--navy); text-align: center; font-size: clamp(1.3rem, 3vw, 1.65rem); font-weight: 800; }
-         .award-banner::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 35%, rgba(255,255,255,0.65) 50%, transparent 65%); transform: translateX(-100%); pointer-events: none; animation: award-shine 5s ease-in-out infinite; }
-         @keyframes award-shine { 0%, 15% { transform: translateX(-100%); } 55%, 100% { transform: translateX(100%); } }
-         @media (prefers-reduced-motion: reduce) { .award-banner::after { animation: none; } }
-         .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 25px; }
-         .program-grid { grid-auto-rows: 1fr; }
-         .program-grid > .card { display: flex; flex-direction: column; justify-content: center; align-items: center; }
-         .program-grid > .card p { align-self: stretch; }
-         .instructor-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; list-style: none; padding: 0; margin: 0; }
-         .instructor-list li { background: var(--card-shine); padding: 22px; border-radius: 10px; border-top: 4px solid var(--secondary); border-bottom: 2px solid var(--gold); box-shadow: 0 8px 22px rgba(var(--navy-rgb), 0.1); text-align: center; }
-         .instructor-list h3 { margin: 0; color: var(--navy); }
-         .instructor-intro { display: flex; flex-direction: column; justify-content: center; align-items: center; }
-         .instructor-intro p { align-self: stretch; }
-         .instructor-intro .shop-btn { background: var(--primary); }
-         .instructor-card-group { display: flex; flex-direction: column; align-items: stretch; gap: 12px; }
-         .instructor-card-group > .shop-btn { display: table; margin-left: auto; margin-right: auto; }
-         .leadership-card-group { display: flex; flex-direction: column; align-items: stretch; gap: 12px; }
-         .leadership-card-group > .shop-btn { display: table; margin-left: auto; margin-right: auto; }
-         .instructor-intro .shop-btn:hover { background: var(--primary-dark); }
-         .leader-profile-photo { display: block; width: 140px; height: 140px; margin: 0 auto 14px; border-radius: 0; object-fit: cover; object-position: center top; }
-         .instructor-roster { margin-top: 22px; }
-         .instructor-roster summary { width: fit-content; margin: 0 auto 18px; padding: 10px 18px; border: 1px solid var(--border-accent); border-radius: 6px; color: var(--navy); background: var(--light-accent); font-weight: 700; cursor: pointer; }
-         .instructor-roster summary:hover, .instructor-roster summary:focus-visible { background: var(--gold-light); outline-color: var(--gold); }
-         .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 25px; }
-         .promo-card { background: linear-gradient(145deg, #ffffff 0%, var(--light) 100%); border: 2px solid var(--secondary); border-radius: 10px; padding: 25px; box-shadow: 0 8px 25px rgba(var(--navy-rgb), 0.1); text-align: center; transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease; }
-         .promo-card:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(var(--secondary-rgb), 0.2); }
-         .promo-tag { display: inline-block; background: linear-gradient(135deg, var(--secondary) 0%, var(--navy) 100%); color: white; font-size: 0.78rem; font-weight: bold; text-transform: uppercase; padding: 7px 12px; border-radius: 12px; margin-bottom: 12px; }
-         .offer-counter { display: flex; align-items: center; gap: 12px; margin: 18px 0; padding: 14px; border: 1px solid var(--gold); border-radius: 10px; background: var(--gold-light); color: var(--navy); }
-         .promo-card .offer-counter { justify-content: center; }
-         .offer-counter-number { display: grid; flex: 0 0 54px; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: var(--navy); color: var(--gold-light); font-size: 1.75rem; font-weight: 800; }
-         .offer-counter-label { font-weight: 700; line-height: 1.3; }
-         .private-lesson-intro { max-width: 900px; margin: 0 auto 28px; color: var(--muted); text-align: center; }
-         .private-lesson-intro h3 { margin: 0 0 14px; color: var(--navy); font-size: clamp(1.35rem, 3vw, 1.75rem); }
-         .private-lesson-benefits { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; max-width: 1100px; margin: 0 auto; padding: 0; list-style: none; }
-         .private-lesson-benefits li { padding: 22px; border-radius: 10px; border-top: 4px solid var(--secondary); border-bottom: 2px solid var(--gold); background: var(--card-shine); box-shadow: 0 8px 22px rgba(var(--navy-rgb), 0.1); color: var(--muted); text-align: center; }
-         .private-lesson-benefits strong { display: block; margin-bottom: 8px; color: var(--navy); }
-         .private-lesson-cta { margin-top: 28px; text-align: center; }
-         .private-lesson-highlights { margin: 0 0 18px; padding-left: 20px; color: var(--muted); font-size: 0.92rem; }
-         .promo-card .private-lesson-highlights { list-style: none; padding: 0; text-align: center; }
-         .private-lesson-highlights li { margin-bottom: 7px; }
-         .news-card { position: relative; overflow: hidden; background: var(--card-shine); border: 1px solid var(--border); border-left: 5px solid var(--secondary); border-radius: 10px; padding: 25px; box-shadow: 0 6px 20px rgba(var(--navy-rgb), 0.08); transition: transform 0.25s ease; }
-         .news-card::before { content: ""; position: absolute; inset: 0; z-index: 0; background: url("image.png") center / 160% auto no-repeat; opacity: 0.2; pointer-events: none; }
-         .news-card > * { position: relative; z-index: 1; }
-         #news .news-card { text-align: center; }
-         .news-card:hover { transform: translateY(-3px); }
-         .master-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 35px; align-items: center; }
-         .master-card { background: var(--card-shine); padding: 30px; border-radius: 10px; box-shadow: 0 8px 26px rgba(var(--navy-rgb), 0.1); border-left: 5px solid var(--gold); border-top: 2px solid var(--secondary); }
-         .master-photo { position: relative; display: block; width: 100%; padding: 0; border: 0; border-radius: 10px; background: none; cursor: zoom-in; transition: transform 0.25s ease; }
-         .master-photo img { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 8px 24px rgba(var(--navy-rgb), 0.18); border: 2px solid rgba(var(--secondary-rgb), 0.35); }
-         .master-photo[aria-pressed="true"] { z-index: 1; transform: scale(1.1); cursor: zoom-out; }
-         .master-photo:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
-         @media (prefers-reduced-motion: reduce) { .master-photo { transition: none; } }
-         .card { background: var(--card-shine); padding: 28px; border-radius: 10px; box-shadow: 0 8px 22px rgba(var(--navy-rgb), 0.1); text-align: center; border-top: 4px solid var(--secondary); border-bottom: 2px solid var(--gold); transition: transform 0.25s ease, box-shadow 0.25s ease; }
-         .about-grid > .card { display: flex; flex-direction: column; justify-content: center; }
-         .about-grid { align-items: start; }
-         #about .about-grid > .card, #programs .program-grid > .card { text-align: center; }
-         .about-grid > #why-us, .about-grid > #our-approach, .about-grid > #our-dojang, .about-grid > #our-curriculum, .about-grid > #our-instructor, .about-grid > #leadership-program { display: block; }
-         #about .about-grid > .about-disclosure, #about .about-grid > .instructor-card-group > .about-disclosure, #about .about-grid > .leadership-card-group > .about-disclosure { padding: 0; overflow: hidden; text-align: left; }
-         .about-disclosure > summary { position: relative; display: flex; min-height: 148px; flex-direction: column; justify-content: center; padding: 24px 72px 24px 26px; background: linear-gradient(145deg, rgba(255,255,255,0.8), rgba(255,255,255,0.25)); cursor: pointer; list-style: none; }
-         .about-disclosure > summary::-webkit-details-marker { display: none; }
-         .about-disclosure > summary:focus-visible { outline: 3px solid var(--gold); outline-offset: -5px; }
-         .about-disclosure > summary::after { content: "⌄"; position: absolute; top: 50%; right: 22px; display: grid; width: 38px; height: 38px; place-items: center; border: 1px solid rgba(var(--gold-rgb), 0.55); border-radius: 50%; background: var(--navy); color: var(--gold-light); font-size: 1.35rem; line-height: 1; transform: translateY(-50%); transition: background 0.2s ease, transform 0.2s ease; }
-         .about-disclosure > summary:hover::after { background: var(--primary); }
-         .about-disclosure[open] > summary { border-bottom: 1px solid var(--border-accent); }
-         .about-disclosure[open] > summary::after { transform: translateY(-50%) rotate(180deg); }
-         .about-disclosure > summary h3 { margin: 0 0 8px; color: var(--navy); text-align: left; }
-         .about-disclosure > summary p { margin: 0; color: var(--muted); line-height: 1.5; }
-         .about-disclosure > summary .disclosure-cta { display: inline-flex; width: fit-content; margin-top: 12px; padding: 7px 12px; border: 1px solid var(--border-accent); border-radius: 999px; background: var(--light-accent); color: var(--navy); font-size: 0.78rem; font-weight: 700; line-height: 1.2; transition: background 0.2s ease, border-color 0.2s ease; }
-         .about-disclosure > summary:hover .disclosure-cta { border-color: var(--gold); background: var(--gold-light); }
-         .about-disclosure > p { margin: 0; padding: 20px 26px 0; text-align: left; }
-         .about-disclosure > p:last-of-type { padding-bottom: 26px; }
-         .about-disclosure > .shop-btn { margin-top: 18px; margin-bottom: 26px; }
-         .disclosure-photo { overflow: hidden; margin: 20px 26px 26px; border: 1px solid var(--border-accent); border-radius: 12px; background: var(--navy); box-shadow: 0 6px 18px rgba(var(--navy-rgb), 0.14); }
-         .disclosure-photo img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
-         .disclosure-photo figcaption { padding: 11px 15px; background: var(--navy); color: var(--gold-light); font-size: 0.86rem; font-weight: 600; text-align: center; }
-         .grid-3 .card:nth-child(3n+2) { border-top-color: var(--primary); background: linear-gradient(145deg, #ffffff, #fbe9e8); }
-         .grid-3 .card:nth-child(3n) { border-top-color: var(--royal-blue); background: linear-gradient(145deg, #ffffff, #e1effa); }
-         .card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(var(--secondary-rgb), 0.2); }
-         .age-tag { display: inline-block; background: var(--light-accent); color: var(--navy-mid); padding: 5px 13px; border-radius: 6px; font-size: 0.85rem; font-weight: bold; margin-bottom: 12px; border: 1px solid var(--border-accent); }
-         .schedule-box { background: var(--card-shine); border: 2px solid var(--border); border-top: 5px solid var(--secondary); border-radius: 10px; padding: 35px 25px; text-align: center; max-width: 850px; margin: 0 auto; box-shadow: 0 10px 26px rgba(var(--navy-rgb), 0.08); }
-         .schedule-badges { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
-         .schedule-private { flex: 0 0 100%; display: flex; flex-direction: column; align-items: center; gap: 10px; }
-         .sched-pill { background: var(--light-accent); border: 1px solid var(--border-accent); color: var(--navy); padding: 8px 16px; border-radius: 20px; font-weight: 600; font-size: 0.9rem; box-shadow: 0 2px 6px rgba(var(--secondary-rgb), 0.12); }
-         .shop-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
-         .shop-item { background: white; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; text-align: center; padding-bottom: 20px; box-shadow: 0 6px 18px rgba(var(--navy-rgb), 0.08); transition: transform 0.25s ease, box-shadow 0.25s ease; }
-         .shop-item:hover { transform: translateY(-3px); box-shadow: 0 10px 25px rgba(var(--secondary-rgb), 0.18); }
-         .shop-icon-box { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); color: white; height: 120px; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 2.2rem; }
-         .shop-icon-box span { font-size: 0.78rem; text-transform: uppercase; margin-top: 6px; color: var(--gold-light); font-weight: bold; letter-spacing: 0.5px; }
-         .shop-btn { display: inline-block; padding: 9px 18px; background: linear-gradient(135deg, var(--royal-blue) 0%, var(--secondary) 100%); color: white; text-decoration: none; border-radius: 5px; font-size: 0.8rem; font-weight: bold; text-transform: uppercase; }
-         .shop-btn:hover { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); }
-         .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 15px; }
-         .gallery-card {
-             position: relative;
-             border-radius: 16px;
-             overflow: hidden;
-             height: 245px;
-             background: var(--navy);
-             display: flex;
-             align-items: center;
-             justify-content: center;
-             border: 2px solid rgba(var(--secondary-rgb), 0.55);
-             box-shadow: 0 8px 24px rgba(var(--royal-blue-rgb), 0.22);
-         }
-         .gallery-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
-         .video-soundtrack-button { display: block; margin: 12px auto; padding: 9px 14px; border: 1px solid var(--gold); border-radius: 6px; color: white; background: var(--royal-blue); font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; }
-         .video-soundtrack-button:hover { background: var(--secondary); }
-         .video-soundtrack-button:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 2px; }
-         .introduction-video { display: block; width: 100%; max-width: 850px; margin: 0 auto; aspect-ratio: 16 / 9; background: var(--navy); border-radius: 10px; }
-         .introduction-transcript { max-width: 850px; margin: 16px auto 0; color: var(--muted); }
-         .introduction-transcript summary { color: var(--navy); font-weight: 700; cursor: pointer; }
-         .introduction-transcript summary:focus-visible { outline: 2px solid var(--secondary); outline-offset: 4px; }
-         .gallery-card img[src="2025-05-06.jpg"] { object-fit: contain; }
-         .gallery-card img[src="image000000(2922).jpg"] { object-fit: contain; object-position: center 30%; background: var(--navy); }
-         .gallery-card img[src="17861804_1512677362084192_6781998400995938239_n.jpg"] { object-position: center 20%; }
-         .gallery-card img[src="10530785_827249443960324_7049852047357874963_n.jpg"] { object-position: center 60%; }
-         .gallery-card img[src="Adrien%20%26%20Ella%201.jpg"] { object-position: center 20%; }
-         .gallery-card:hover img { transform: scale(1.05); }
-         .gallery-caption {
-             position: absolute;
-             bottom: 0;
-             left: 0;
-             right: 0;
-             background: linear-gradient(90deg, rgba(var(--navy-rgb), 0.95), rgba(var(--navy-mid-rgb), 0.92), rgba(var(--secondary-rgb), 0.92));
-             color: white;
-             padding: 12px;
-             font-weight: 600;
-             text-align: center;
-             border-top: 1px solid rgba(var(--gold-rgb), 0.5);
-         }
-         #gallery .gallery-grid > .gallery-card:hover .gallery-caption { visibility: hidden; }
-         .review-card { background: var(--card-shine); padding: 26px; border-radius: 16px; border: 1px solid var(--border-accent); box-shadow: 0 8px 24px rgba(var(--navy-rgb), 0.1); transition: transform 0.25s ease, border-color 0.25s ease; }
-         .review-card:hover { transform: translateY(-5px); border-color: var(--gold); }
-         .stars { color: var(--gold); font-size: 1.25rem; margin-bottom: 10px; text-shadow: 0 0 10px rgba(var(--gold-rgb), 0.45); }
-         .contact-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 36px; }
-         .info-card { background: linear-gradient(145deg, #ffffff 0%, var(--light-accent) 100%); padding: 30px; border-radius: 16px; border: 1px solid rgba(var(--secondary-rgb), 0.3); box-shadow: 0 8px 24px rgba(var(--royal-blue-rgb), 0.12); }
-         .hours-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
-         .hours-table td { padding: 6px 0; border-bottom: 1px solid rgba(var(--secondary-rgb), 0.2); }
-         .hours-table td:last-child { text-align: right; font-weight: 700; color: var(--navy); }
-         .map-frame { width: 100%; height: 220px; border: 2px solid rgba(var(--secondary-rgb), 0.4); border-radius: 12px; margin-top: 16px; }
-         .form-box { background: linear-gradient(155deg, #ffffff 0%, var(--light) 100%); padding: 32px; border-radius: 16px; box-shadow: 0 12px 32px rgba(var(--royal-blue-rgb), 0.14); border: 1px solid rgba(var(--secondary-rgb), 0.25); }
-         .form-group { margin-bottom: 15px; }
-         .form-group label { display: block; margin-bottom: 5px; font-weight: 700; font-size: 0.9rem; color: var(--navy); }
-         .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 11px; border: 1px solid var(--border-accent); border-radius: 8px; font-size: 0.95rem; background: #ffffff; }
-         .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--secondary); box-shadow: 0 0 0 3px rgba(var(--secondary-rgb), 0.2); }
-         .form-group .consent-label { display: flex; align-items: flex-start; gap: 10px; font-weight: 500; line-height: 1.5; cursor: pointer; }
-         .form-group .consent-checkbox { flex: 0 0 auto; width: 18px; height: 18px; margin: 3px 0 0; padding: 0; accent-color: var(--secondary); }
-         .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-         footer { background: var(--navy-shine); color: var(--text); text-align: center; padding: 38px 20px; font-size: 0.92rem; border-top: 2px solid var(--border-accent); }
-         .footer-logo { display: block; height: 80px; width: auto; margin: 0 0 12px; border: 2px solid var(--gold); border-radius: 8px; }
-         footer a { color: var(--gold); text-decoration: none; font-weight: 600; }
-         footer a:hover { text-decoration: underline; }
-         .footer-contact, .footer-contact a, .footer-contact a:hover { color: #000; }
-         .background-music-control { position: fixed; right: 16px; bottom: 16px; z-index: 1000; display: flex; align-items: center; gap: 9px; padding: 8px 12px; border: 1px solid var(--gold); border-radius: 999px; background: rgba(var(--navy-rgb), 0.96); box-shadow: 0 4px 16px rgba(var(--navy-rgb), 0.28); }
-         .background-music-control button { border: 0; border-radius: 999px; padding: 8px 13px; color: white; background: var(--royal-blue); font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; }
-         .background-music-control button:hover { background: var(--secondary); }
-         .background-music-control button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
-         .social-icon { width: 1.25em; height: 1.25em; vertical-align: -0.25em; margin-right: 6px; }
-         .social-follow { margin-top: 22px; padding: 22px 16px; background: var(--card-shine); border: 1px solid var(--border-accent); border-radius: 14px; box-shadow: 0 6px 18px rgba(var(--navy-rgb), 0.1); }
-         .social-follow h3 { margin: 0 0 6px; color: var(--navy); }
-         .social-follow p { margin: 0 0 14px; }
-         .social-buttons { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
-         .social-buttons .btn { display: inline-flex; align-items: center; background: #ffffff; color: var(--navy); border: 2px solid var(--border-accent); }
-         .social-buttons .btn:hover { background: var(--light-accent); color: var(--navy); }
-         .music-status { color: var(--gold-light); font-size: 0.78rem; }
-         @media (max-width: 768px) {
-             header { flex-direction: column; gap: 10px; text-align: center; }
-             .nav-dropdown-menu { left: 50%; transform: translateX(-50%); }
-             .form-row { grid-template-columns: 1fr; }
-             .hero { padding: 48px 20px; }
-             .hero-copy { margin: 0 auto; }
-             .hero-badges, .hero-buttons { justify-content: center; }
-             .hero h2 { font-size: 2.1rem; }
-         }
-         @media (max-width: 480px) {
-             .background-music-control { right: 10px; bottom: 10px; gap: 6px; padding: 6px 8px; }
-             .background-music-control button { padding: 7px 10px; }
-             .music-status { font-size: 0.7rem; }
-         }
-    </style>
+    <link rel="stylesheet" href="site.css">
     <link rel="stylesheet" href="theme.css">
 </head>
 <body>
@@ -249,7 +21,7 @@
 
     <header>
         <div style="display:flex; align-items:center; gap:12px;">
-            <a class="brand-link" href="#home">
+            <a class="brand-link" href="index.html#home">
                 <img src="JEONS-TKD-FINAL.jpg" alt="" style="height:60px; width:auto; border-radius:8px; border:2px solid var(--gold); box-shadow:0 0 12px rgba(var(--gold-rgb),0.25);">
                 <h1><span>A Plus</span> Grand Master Jeon Taekwondo</h1>
             </a>
@@ -258,39 +30,35 @@
             <details class="nav-dropdown">
                 <summary>About</summary>
                 <div class="nav-dropdown-menu">
-                    <a href="#about">About Overview</a>
-                    <a href="#why-us">Why Us?</a>
-                    <a href="#our-approach">Our Approach</a>
-                    <a href="#our-dojang">Our Dojang</a>
-                    <a href="#our-curriculum">Our Curriculum</a>
-                    <a href="#master">Grand Master Jeon</a>
-                    <a href="#instructors">Meet Our Instructors</a>
-                    <a href="#black-belt-leaders">Meet Our Black Belt Leaders</a>
+                    <a href="index.html#about">About Overview</a>
+                    <a href="index.html#why-us">Why Us?</a>
+                    <a href="index.html#our-approach">Our Approach</a>
+                    <a href="index.html#our-dojang">Our Dojang</a>
+                    <a href="index.html#our-curriculum">Our Curriculum</a>
+                    <a href="index.html#master">Grand Master Jeon</a>
+                    <a href="index.html#instructors">Meet Our Instructors</a>
+                    <a href="index.html#black-belt-leaders">Meet Our Black Belt Leaders</a>
                 </div>
             </details>
-            <a href="#news">News &amp; Promos</a>
-            <a href="#programs">Programs</a>
-            <a href="#schedule">Schedule</a>
-            <a href="#shop">Pro Shop</a>
-            <a href="#gallery">Gallery</a>
-            <a href="#reviews">Reviews</a>
+            <a href="index.html#news">News &amp; Promos</a>
+            <a href="index.html#programs">Programs</a>
+            <a href="index.html#schedule">Schedule</a>
+            <a href="index.html#shop">Pro Shop</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="index.html#reviews">Reviews</a>
             <a href="https://www.instagram.com/masterjeonstkd/" target="_blank" rel="noopener noreferrer">Instagram</a>
             <a href="https://www.tiktok.com/@master.jeon.taek" target="_blank" rel="noopener noreferrer"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 3v11.2a4.3 4.3 0 1 1-3.3-4.2v3.2a1.3 1.3 0 1 0 .3 1V3h3c.3 2.2 1.6 3.5 3.5 3.9v3.2a8.3 8.3 0 0 1-3.5-1.3V3z" fill="#25f4ee" transform="translate(-1 0)"/><path d="M15.5 3v11.2a4.3 4.3 0 1 1-3.3-4.2v3.2a1.3 1.3 0 1 0 .3 1V3h3c.3 2.2 1.6 3.5 3.5 3.9v3.2a8.3 8.3 0 0 1-3.5-1.3V3z" fill="#fe2c55" transform="translate(1 0)"/><path d="M15.5 3v11.2a4.3 4.3 0 1 1-3.3-4.2v3.2a1.3 1.3 0 1 0 .3 1V3h3c.3 2.2 1.6 3.5 3.5 3.9v3.2a8.3 8.3 0 0 1-3.5-1.3V3z" fill="#fff"/></svg>TikTok</a>
-            <a href="#signup" class="nav-cta">Sign Up: Free Trial</a>
+            <a href="index.html#signup" class="nav-cta">Sign Up: Free Trial</a>
         </nav>
     </header>
 
     <section class="hero">
         <div class="hero-slideshow" aria-hidden="true">
             <div class="hero-slides">
-                <div class="hero-slide hero-slide-dad"><img class="hero-slide-image" src="dad-hero.jpg" alt=""></div>
-                <div class="hero-slide"><img class="hero-slide-image" src="Anabel 1.jpg" alt=""></div>
-                <div class="hero-slide"><img class="hero-slide-image" src="17861804_1512677362084192_6781998400995938239_n.jpg" alt=""></div>
+                <div class="hero-slide"><img class="hero-slide-image" src="Master%20Jeon%20final%20proof.jpeg" alt=""></div>
                 <div class="hero-slide"><img class="hero-slide-image" src="2023-08-1912536.jpg" alt=""></div>
-                <div class="hero-slide"><img class="hero-slide-image" src="3.webp" alt=""></div>
-                <div class="hero-slide"><img class="hero-slide-image" src="20260718_102113.jpg" alt=""></div>
-                <div class="hero-slide"><img class="hero-slide-image" src="Adrien%20%26%20Ella%204.jpg" alt=""></div>
-                <div class="hero-slide hero-slide-dad"><img class="hero-slide-image" src="dad-hero.jpg" alt=""></div>
+                <div class="hero-slide"><img class="hero-slide-image" src="Master%20Jeon%20Demo.jpg" alt=""></div>
+                <div class="hero-slide"><img class="hero-slide-image" src="Master%20Jeon%20final%20proof.jpeg" alt=""></div>
             </div>
         </div>
         <div class="hero-copy">
@@ -317,7 +85,7 @@
             <div class="underline"></div>
             <p>Get to know A Plus Grand Master Jeon Taekwondo.</p>
         </div>
-        <video id="introduction-video" class="introduction-video" controls playsinline preload="none" poster="1000024514.jpg" aria-label="Introduction to A Plus Grand Master Jeon Taekwondo">
+        <video id="introduction-video" class="introduction-video" controls playsinline preload="none" poster="Master%20Jeon%20final%20proof.jpeg" aria-label="Introduction to A Plus Grand Master Jeon Taekwondo">
             <source src="dojang-welcome.mp4" type="video/mp4">
             Your browser does not support video. <a href="dojang-welcome.mp4">Download the dojang introduction video</a>.
         </video>
@@ -420,14 +188,14 @@
         <details class="instructor-roster">
             <summary>Our Black Belt Leaders</summary>
             <ul class="instructor-list">
-                <li><img class="leader-profile-photo" src="Anabel%201.jpg" alt="Anabel Lam competing in Taekwondo and holding a gold award"><h3>3rd Degree Black Belt, Lam</h3></li>
-                <li><h3>3rd Degree Black Belt, Gilmore</h3></li>
-                <li><img class="leader-profile-photo" src="Ali.png" alt="Sudol in her Taekwondo uniform and 3rd degree black belt"><h3>3rd Degree Black Belt, Sudol</h3></li>
                 <li><h3>3rd Degree Black Belt, Lam</h3></li>
-                <li><img class="leader-profile-photo" src="Tee.jpeg" alt="Romi Tee wearing her Taekwondo uniform and black belt"><h3>2nd Degree Black Belt, Tee</h3></li>
+                <li><h3>3rd Degree Black Belt, Gilmore</h3></li>
+                <li><h3>3rd Degree Black Belt, Sudol</h3></li>
+                <li><h3>3rd Degree Black Belt, Lam</h3></li>
+                <li><h3>2nd Degree Black Belt, Tee</h3></li>
                 <li><h3>2nd Degree Black Belt, Lam</h3></li>
                 <li><h3>2nd Degree Black Belt, Lam</h3></li>
-                <li><img class="leader-profile-photo" src="Ella%203.jpg" alt="Bergeron wearing her Taekwondo uniform"><h3>2nd Degree Black Belt, Bergeron</h3></li>
+                <li><h3>2nd Degree Black Belt, Bergeron</h3></li>
                 <li><h3>2nd Degree Black Belt, Colasante</h3></li>
             </ul>
         </details>
@@ -534,6 +302,20 @@
                     <li><strong>Instructor &amp; Coach:</strong><br>Princeton University Taekwondo Program, Physical Education Dept.<br>U.S. Army Military Academy at West Point Taekwondo Team<br>USA National Championships &amp; USA Jr. Olympic New Jersey State Team Head Coach</li>
                     <li><strong>25 Years Serving Chester, NJ:</strong><br>For over two decades, local families from Chester, Mendham, and Long Valley have trusted us to provide authentic, heart-centered Taekwondo instruction. Watching former young students grow into black belts—and now return with kids of their own—is the greatest reward of our 25-year legacy.</li>
                 </ul>
+            </div>
+        </div>
+        <div class="gallery-grid" style="margin-top:30px;">
+            <div class="gallery-card">
+                <img src="Master%20Jeon%20Demo.jpg" alt="Grand Master Jeon Demonstration">
+                <div class="gallery-caption">Grand Master Jeon Martial Arts Demonstration</div>
+            </div>
+            <div class="gallery-card">
+                <img src="2023-08-1912536.jpg" alt="Grand Master Jeon performing a jumping side kick at the dojang">
+                <div class="gallery-caption">Grand Master Jeon in Action</div>
+            </div>
+            <div class="gallery-card">
+                <img src="11247711_1101171803234752_2714191257292080415_n.jpg" alt="Grand Master Jeon with the presidents of World Taekwondo and the Pan American Taekwondo Union">
+                <div class="gallery-caption">With the President of World Taekwondo and the President of the Pan American Taekwondo Union</div>
             </div>
         </div>
     </section>
@@ -660,161 +442,14 @@
         </section>
     </div>
 
-    <section id="gallery" class="section">
+    <section id="gallery" class="section" aria-labelledby="gallery-link-title">
         <div class="section-title">
-            <h2>Dojang Photo &amp; Video Gallery</h2>
+            <h2 id="gallery-link-title">Dojang Photo &amp; Video Gallery</h2>
             <div class="underline"></div>
-            <p>Highlights from Grand Master Jeon's classes, student milestones, and daily training in Chester, NJ.</p>
-            <p>Enjoy our videos? Subscribe to our YouTube channel for more training and dojang highlights!</p>
-            <a href="https://www.youtube.com/@APlusTaekwondo?sub_confirmation=1" target="_blank" rel="noopener noreferrer" class="btn" style="margin-top:16px;"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4.5" width="22" height="15" rx="4.5" fill="#ff0000"/><path d="M10 8.7v6.6l5.7-3.3z" fill="#fff"/></svg>Subscribe on YouTube</a>
+            <p>Explore photos and videos of our students, classes, and dojang community.</p>
         </div>
-
-        <div class="gallery-grid">
-            <div class="gallery-card">
-                <img src="Adrien%20%26%20Ella%201.jpg" alt="Two black belt students laughing together at the dojang">
-                <div class="gallery-caption">Building Friendships and Making Memories Together</div>
-            </div>
-            <div class="gallery-card">
-                <img src="20260917_184911.jpg" alt="Taekwondo students posing with practice staffs at the dojang">
-                <div class="gallery-caption">Building Friendships Through Taekwondo</div>
-            </div>
-            <div class="gallery-card">
-                <img src="IMG_20261122_192555.jpg" alt="Taekwondo athlete holding a gold medal and certificate at the 2025 International Kukkiwon Open Cup">
-                <div class="gallery-caption">Celebrating Gold at the 2025 International Kukkiwon Open Cup</div>
-            </div>
-            <div class="gallery-card">
-                <img src="11169416_1009019465783320_6141996570803873612_o.jpg" alt="Gold Medal Demo Team, Korea">
-                <div class="gallery-caption">Gold Medal Demo Team, Korea</div>
-            </div>
-            <div class="gallery-card">
-                <img src="10530785_827249443960324_7049852047357874963_n.jpg" alt="Three New Jersey Taekwondo team athletes wearing USA jackets during a championship trip">
-                <div class="gallery-caption">Representing New Jersey at the National Championships</div>
-            </div>
-            <div class="gallery-card">
-                <img src="image000000(2922).jpg" alt="Young Taekwondo student celebrating his white belt test at the dojang">
-                <div class="gallery-caption">A Proud Moment at His White Belt Test</div>
-            </div>
-            <div class="gallery-card">
-                <img src="unnamed%20(1).jpg" alt="Exhibition, The World Taekwondo Demo Team at West Point">
-                <div class="gallery-caption">Exhibition, The World Taekwondo Demo Team at West Point</div>
-            </div>
-            <div class="gallery-card">
-                <img src="unnamed.jpg" alt="Taekwondo board-breaking demonstration before a military audience">
-                <div class="gallery-caption">West Point Taekwondo Demonstration &amp; Board Breaking</div>
-            </div>
-            <div class="gallery-card">
-                <img src="17861804_1512677362084192_6781998400995938239_n.jpg" alt="Taekwondo athlete performing a flying kick before a military audience">
-                <div class="gallery-caption">Flying Kick Demonstration for U.S. Military Cadets</div>
-            </div>
-            <div class="gallery-card">
-                <img src="Master%20Jeon%20Demo.jpg" alt="Grand Master Jeon Demonstration">
-                <div class="gallery-caption">Grand Master Jeon Martial Arts Demonstration</div>
-            </div>
-            <div class="gallery-card">
-                <img src="2023-08-1912536.jpg" alt="Grand Master Jeon performing a jumping side kick at the dojang">
-                <div class="gallery-caption">Grand Master Jeon in Action</div>
-            </div>
-            <div class="gallery-card">
-                <img src="2025-05-06%20(2).jpg" alt="A Plus Taekwondo Community">
-                <div class="gallery-caption">Practice with the World Taekwondo Federation demonstration team.</div>
-            </div>
-            <div class="gallery-card">
-                <img src="11247711_1101171803234752_2714191257292080415_n.jpg" alt="Grand Master Jeon with the presidents of World Taekwondo and the Pan American Taekwondo Union">
-                <div class="gallery-caption">With the President of World Taekwondo and the President of the Pan American Taekwondo Union</div>
-            </div>
-            <div class="gallery-card">
-                <img src="2023-08-19.jpg" alt="Puerto Rico National Team at the Pan Am Championships">
-                <div class="gallery-caption">Puerto Rico National Team, Pan Am Championships</div>
-            </div>
-            <div class="gallery-card">
-                <img src="2025-05-06%20(1).jpg" alt="Youth &amp; Teen Taekwondo">
-                <div class="gallery-caption">West Point Taekwondo Team with U.S. Army Brigadier General</div>
-            </div>
-            <div class="gallery-card">
-                <img src="2026-04-10.jpg" alt="West Point & Royal Military College of Canada (RMC) Taekwondo Team">
-                <div class="gallery-caption">West Point &amp; Royal Military College of Canada (RMC) Taekwondo Team</div>
-            </div>
-            <div class="gallery-card">
-                <img src="2026-04-10%20(1).jpg" alt="Taekwondo Student Practice">
-                <div class="gallery-caption">Annual Competition West Point vs Royal Military College of Canada (RMC)</div>
-            </div>
-            <div class="gallery-card">
-                <img src="West%20Point%20Group%20Picture.jpg" alt="West Point Taekwondo Group">
-                <div class="gallery-caption">U.S. Military Academy at West Point Group</div>
-            </div>
-            <div class="gallery-card">
-                <img src="Princeton%20Picture.jpg" alt="Princeton University Taekwondo">
-                <div class="gallery-caption">Princeton University Taekwondo Instruction</div>
-            </div>
-            <div class="gallery-card">
-                <img src="13716183_1253765727975358_6498699381067644389_n.jpg" alt="Students wearing traditional Korean hanbok during a visit to Korea">
-                <div class="gallery-caption">A Cultural Visit to Korea</div>
-            </div>
-            <div class="gallery-card">
-                <img src="14632899_1347315835287013_455694675837719545_n.jpg" alt="Students and families celebrating Halloween at the dojang">
-                <div class="gallery-caption">Halloween Fun at the Dojang</div>
-            </div>
-            <div class="gallery-card">
-                <img src="2023-09-21.jpg" alt="Students and families on a group whitewater rafting trip in Pennsylvania">
-                <div class="gallery-caption">Dojang Family Whitewater Rafting Adventure in Pennsylvania</div>
-            </div>
-            <div class="gallery-card">
-                <img src="2023-11-10.jpg" alt="Dojang students and families preparing for a whitewater rafting trip">
-                <div class="gallery-caption">Whitewater Rafting with Our Dojang Family</div>
-            </div>
-            <div class="gallery-card">
-                <img src="17361988_1487058087979453_4065567911989076269_n.jpg" alt="Students practicing sparring in protective gear at the dojang">
-                <div class="gallery-caption">Sparring Class: Building Skill, Focus &amp; Confidence</div>
-            </div>
-            <div class="gallery-card">
-                <img src="2026-04-10%20(2).jpg" alt="Chester NJ Taekwondo Students">
-                <div class="gallery-caption">Discipline &amp; Martial Arts Excellence</div>
-            </div>
-            <div class="gallery-card">
-                <img src="2025-05-06.jpg" alt="Taekwondo Belt &amp; Technique Drills">
-                <div class="gallery-caption">Traditional Taekwondo Forms &amp; Drills</div>
-            </div>
-            <div class="gallery-card">
-                <img src="20260718_102113.jpg" alt="A Plus Grand Master Jeon Taekwondo Students">
-                <div class="gallery-caption">Chester Dojang Training &amp; Community</div>
-            </div>
-            <div class="gallery-card">
-                <img src="1000024514.jpg" alt="Interior of the A Plus Grand Master Jeon Taekwondo dojang in Chester, New Jersey">
-                <div class="gallery-caption">Step Inside Our Chester Dojang</div>
-            </div>
-            <div class="gallery-card">
-                <img src="1000024515.jpg" alt="Dojang lobby featuring Grand Master Jeon's martial arts photos and memorabilia">
-                <div class="gallery-caption">A Legacy of Taekwondo in Chester</div>
-            </div>
-            <div class="gallery-card">
-                <img src="unnamed.webp" alt="Taekwondo Belt &amp; Technique Training">
-                <div class="gallery-caption">Focus, Discipline &amp; Belt Progression</div>
-            </div>
-            <div class="gallery-card">
-                <img src="3.webp" alt="A Plus Taekwondo Class Session">
-                <div class="gallery-caption">Building Confidence for All Ages</div>
-            </div>
-            <div class="gallery-card">
-                <img src="unnamed%20(2).webp" alt="Certified Black Belt Test">
-                <div class="gallery-caption">Certified Black Belt Test</div>
-            </div>
-        </div>
-
-        <div style="max-width:850px; margin:0 auto 35px auto; background:var(--card-shine); border-radius:16px; overflow:hidden; border:1px solid var(--border-accent); box-shadow: 0 10px 30px rgba(var(--navy-rgb),0.12);">
-            <video id="dojang-class-action-video" controls playsinline style="width:100%; max-height:480px; display:block; margin:0 auto;">
-                <source src="VID_20250203_194409_298.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
-            <button id="class-action-soundtrack" class="video-soundtrack-button" type="button" aria-pressed="false">♫ Play with music</button>
-            <div style="padding:14px 20px; color:var(--navy); font-weight:600; text-align:center; background:linear-gradient(90deg, var(--gold-light), var(--light-accent), var(--card-shine));">
-                🎬 Dojang Training &amp; Class Action at A Plus Grand Master Jeon Taekwondo
-            </div>
-        </div>
-
-        <div style="text-align:center; margin-top:34px;">
-            <a href="https://www.instagram.com/masterjeonstkd/" target="_blank" rel="noopener noreferrer" class="btn">
-                <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="ig-g3" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".65" stop-color="#d62976"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="url(#ig-g3)"/><circle cx="12" cy="12" r="4.6" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="17.6" cy="6.4" r="1.2" fill="#fff"/></svg>See More Photos &amp; Videos on Instagram (@masterjeonstkd)
-            </a>
+        <div style="text-align:center;">
+            <a href="gallery.html" class="btn">View Photo &amp; Video Gallery</a>
         </div>
     </section>
 
@@ -1000,254 +635,7 @@
         <button id="music-toggle" type="button" aria-pressed="false">♫ Play music</button>
         <span id="music-status" class="music-status" aria-live="polite">Music is off</span>
     </div>
-    <script>
-        (() => {
-            const slideshow = document.querySelector('.hero-slideshow');
-            const slides = slideshow.querySelector('.hero-slides');
-            const slideshowToggle = document.querySelector('.hero-slideshow-toggle');
-            const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-            let slideIndex = 0;
-            let slideshowTimer;
-            let slideshowPaused = false;
+    <script src="site.js"></script>
 
-            function stopSlideshow() {
-                clearInterval(slideshowTimer);
-                slideshowTimer = null;
-                slideshowToggle.textContent = 'Play slideshow';
-            }
-
-            function resetToStart() {
-                slides.style.transition = 'none';
-                slideIndex = 0;
-                slides.style.transform = 'translateX(0)';
-                slides.offsetWidth;
-                slides.style.transition = '';
-            }
-
-            function advanceSlide() {
-                if (slideIndex >= slides.children.length - 1) resetToStart();
-                slideIndex += 1;
-                slides.style.transform = `translateX(-${slideIndex * 100}%)`;
-                slideshow.classList.add('is-flashing');
-            }
-
-            function startSlideshow() {
-                slideshowToggle.textContent = 'Pause slideshow';
-                clearInterval(slideshowTimer);
-                slideshowTimer = setInterval(advanceSlide, 2000);
-            }
-
-            document.addEventListener('visibilitychange', () => {
-                if (document.hidden) return;
-                if (slideIndex >= slides.children.length - 1) resetToStart();
-                if (!slideshowPaused && !reducedMotion.matches) startSlideshow();
-            });
-            slideshow.addEventListener('animationend', () => slideshow.classList.remove('is-flashing'));
-            slideshowToggle.addEventListener('click', () => {
-                slideshowPaused = !slideshowPaused;
-                if (slideshowPaused) stopSlideshow();
-                else startSlideshow();
-            });
-            function updateSlideshowMotion() {
-                if (reducedMotion.matches) {
-                    stopSlideshow();
-                    slideshow.classList.remove('is-flashing');
-                    if (slideIndex === slides.children.length - 1) {
-                        slideIndex = 0;
-                        slides.style.transform = 'translateX(0)';
-                    }
-                    slideshowToggle.hidden = true;
-                } else {
-                    slideshowToggle.hidden = false;
-                    if (!slideshowPaused && !slideshowTimer) startSlideshow();
-                }
-            }
-            reducedMotion.addEventListener('change', updateSlideshowMotion);
-            updateSlideshowMotion();
-
-            const masterPhoto = document.querySelector('.master-photo');
-            masterPhoto.addEventListener('click', () => {
-                masterPhoto.setAttribute('aria-pressed', masterPhoto.getAttribute('aria-pressed') === 'false' ? 'true' : 'false');
-            });
-
-            const aboutDropdown = document.querySelector('.nav-dropdown');
-            document.addEventListener('click', event => {
-                if (!aboutDropdown.contains(event.target) || event.target.closest('.nav-dropdown-menu a')) {
-                    aboutDropdown.open = false;
-                }
-            });
-            window.addEventListener('scroll', () => {
-                aboutDropdown.open = false;
-            }, { passive: true });
-
-            const revealableSectionIds = new Set(['instructors', 'black-belt-leaders']);
-
-            function showSelectedSection(id) {
-                revealableSectionIds.forEach(sectionId => {
-                    document.getElementById(sectionId).hidden = sectionId !== id;
-                });
-            }
-
-            document.querySelectorAll('a[href^="#"]').forEach(link => {
-                const id = link.getAttribute('href').slice(1);
-                if (revealableSectionIds.has(id)) {
-                    link.addEventListener('click', () => showSelectedSection(id));
-                }
-            });
-
-            function showSectionFromHash() {
-                showSelectedSection(window.location.hash.slice(1));
-            }
-
-            window.addEventListener('hashchange', showSectionFromHash);
-            showSectionFromHash();
-
-            const button = document.getElementById('music-toggle');
-            const status = document.getElementById('music-status');
-            const introductionVideo = document.getElementById('introduction-video');
-            const classVideo = document.getElementById('dojang-class-action-video');
-            const videoButton = document.getElementById('class-action-soundtrack');
-            const melody = [69, 72, 74, 76, 79, 76, 74, 72, 69, 72, 74, 79, 81, 79, 76, 74];
-            const bass = [45, 52, 48, 55];
-            const beatLength = 0.48;
-            let audio;
-            let masterGain;
-            let scheduler;
-            let nextNoteTime = 0;
-            let step = 0;
-            let videoMusicActive = false;
-            let videoWasMuted = false;
-
-            function playNote(midiNote, start, duration, volume, type) {
-                const oscillator = audio.createOscillator();
-                const envelope = audio.createGain();
-                oscillator.type = type;
-                oscillator.frequency.value = 440 * (2 ** ((midiNote - 69) / 12));
-                envelope.gain.setValueAtTime(0.0001, start);
-                envelope.gain.exponentialRampToValueAtTime(volume, start + 0.025);
-                envelope.gain.exponentialRampToValueAtTime(0.0001, start + duration);
-                oscillator.connect(envelope);
-                envelope.connect(masterGain);
-                oscillator.start(start);
-                oscillator.stop(start + duration + 0.02);
-            }
-
-            function scheduleNotes() {
-                while (nextNoteTime < audio.currentTime + 0.1) {
-                    playNote(melody[step % melody.length], nextNoteTime, 0.38, 0.12, 'triangle');
-                    if (step % 4 === 0) {
-                        playNote(bass[(step / 4) % bass.length], nextNoteTime, 0.85, 0.045, 'sine');
-                    }
-                    step += 1;
-                    nextNoteTime += beatLength;
-                }
-            }
-
-            function setPlaying(playing) {
-                button.textContent = playing ? '♫ Pause music' : '♫ Play music';
-                button.setAttribute('aria-pressed', String(playing));
-                status.textContent = playing ? 'Music is playing' : 'Music is off';
-                const soundtrackPlaying = playing && videoMusicActive;
-                videoButton.textContent = soundtrackPlaying ? '♫ Stop soundtrack' : '♫ Play with music';
-                videoButton.setAttribute('aria-pressed', String(soundtrackPlaying));
-            }
-
-            async function startMusic() {
-                introductionVideo.pause();
-                if (!audio) {
-                    const AudioContext = window.AudioContext;
-                    if (!AudioContext) throw new Error('Web Audio is not supported');
-                    audio = new AudioContext();
-                    masterGain = audio.createGain();
-                    masterGain.gain.value = 0.18;
-                    masterGain.connect(audio.destination);
-                }
-
-                if (audio.state !== 'running') {
-                    await audio.resume();
-                    nextNoteTime = audio.currentTime + 0.05;
-                    scheduleNotes();
-                    scheduler = setInterval(scheduleNotes, 25);
-                }
-                setPlaying(true);
-            }
-
-            async function stopMusic() {
-                clearInterval(scheduler);
-                scheduler = undefined;
-                if (videoMusicActive) {
-                    videoMusicActive = false;
-                    classVideo.muted = videoWasMuted;
-                }
-                if (audio && audio.state === 'running') await audio.suspend();
-                setPlaying(false);
-            }
-
-            async function reportPlaybackError(error, message) {
-                clearInterval(scheduler);
-                scheduler = undefined;
-                if (videoMusicActive) classVideo.muted = videoWasMuted;
-                videoMusicActive = false;
-                setPlaying(false);
-                status.textContent = message;
-                console.error(message, error);
-                if (audio && audio.state === 'running') {
-                    try {
-                        await audio.suspend();
-                    } catch (suspendError) {
-                        console.error('Could not suspend background music after playback failed:', suspendError);
-                    }
-                }
-            }
-
-            button.addEventListener('click', async () => {
-                try {
-                    if (audio && audio.state === 'running') {
-                        await stopMusic();
-                    } else {
-                        await startMusic();
-                    }
-                } catch (error) {
-                    await reportPlaybackError(error, 'Background music could not start in this browser');
-                }
-            });
-
-            videoButton.addEventListener('click', async () => {
-                try {
-                    if (videoMusicActive) {
-                        await stopMusic();
-                        return;
-                    }
-                    videoWasMuted = classVideo.muted;
-                    classVideo.muted = true;
-                    await startMusic();
-                    if (classVideo.paused) await classVideo.play();
-                    videoMusicActive = true;
-                    setPlaying(true);
-                } catch (error) {
-                    classVideo.muted = videoWasMuted;
-                    await reportPlaybackError(error, 'Video soundtrack could not start');
-                }
-            });
-
-            introductionVideo.addEventListener('play', () => {
-                classVideo.pause();
-                if (audio && audio.state === 'running') {
-                    stopMusic().catch(error => reportPlaybackError(error, 'Background music could not stop'));
-                }
-            });
-            classVideo.addEventListener('play', () => introductionVideo.pause());
-            classVideo.addEventListener('pause', () => {
-                if (videoMusicActive && !classVideo.ended) {
-                    stopMusic().catch(error => reportPlaybackError(error, 'Video soundtrack could not stop'));
-                }
-            });
-            classVideo.addEventListener('ended', () => {
-                if (videoMusicActive) {
-                    stopMusic().catch(error => reportPlaybackError(error, 'Video soundtrack could not stop'));
-                }
-            });
-        })();
-    </script>
 </body>
 </html>
