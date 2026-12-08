@@ -381,6 +381,11 @@ footer {
         padding-left: 0;
     }
 
+    .hero-slide-dad .hero-slide-image,
+    .hero-slide:nth-child(2) .hero-slide-image {
+        transform: translateY(60px);
+    }
+
     .top-bar {
         justify-content: center;
         text-align: center;
