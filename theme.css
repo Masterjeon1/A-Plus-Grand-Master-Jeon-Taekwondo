@@ -149,10 +149,6 @@
     border-top-color: var(--primary);
 }
 
-.music-status {
-    color: var(--gold-light);
-}
-
 body {
     background: #f7faf9;
     color: #273232;

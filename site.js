@@ -128,8 +128,6 @@
             window.addEventListener('hashchange', showSectionFromHash);
             showSectionFromHash();
 
-            const button = document.getElementById('music-toggle');
-            const status = document.getElementById('music-status');
             const introductionVideo = document.getElementById('introduction-video');
             const classVideo = document.getElementById('dojang-class-action-video');
             const videoButton = document.getElementById('class-action-soundtrack');
@@ -170,9 +168,6 @@
             }
 
             function setPlaying(playing) {
-                button.textContent = playing ? '♫ Pause music' : '♫ Play music';
-                button.setAttribute('aria-pressed', String(playing));
-                status.textContent = playing ? 'Music is playing' : 'Music is off';
                 const soundtrackPlaying = playing && videoMusicActive;
                 if (videoButton) {
                     videoButton.textContent = soundtrackPlaying ? '♫ Stop soundtrack' : '♫ Play with music';
@@ -217,7 +212,7 @@
                 if (videoMusicActive) classVideo.muted = videoWasMuted;
                 videoMusicActive = false;
                 setPlaying(false);
-                status.textContent = message;
+                if (videoButton) videoButton.textContent = message;
                 console.error(message, error);
                 if (audio && audio.state === 'running') {
                     try {
@@ -227,18 +222,6 @@
                     }
                 }
             }
-
-            button.addEventListener('click', async () => {
-                try {
-                    if (audio && audio.state === 'running') {
-                        await stopMusic();
-                    } else {
-                        await startMusic();
-                    }
-                } catch (error) {
-                    await reportPlaybackError(error, 'Background music could not start in this browser');
-                }
-            });
 
             videoButton?.addEventListener('click', async () => {
                 try {
@@ -261,7 +244,7 @@
             introductionVideo?.addEventListener('play', () => {
                 classVideo?.pause();
                 if (audio && audio.state === 'running') {
-                    stopMusic().catch(error => reportPlaybackError(error, 'Background music could not stop'));
+                    stopMusic().catch(error => reportPlaybackError(error, 'Video soundtrack could not stop'));
                 }
             });
             classVideo?.addEventListener('play', () => introductionVideo?.pause());

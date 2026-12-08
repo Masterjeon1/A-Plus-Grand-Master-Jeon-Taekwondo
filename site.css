@@ -209,10 +209,6 @@
          footer a { color: var(--gold); text-decoration: none; font-weight: 600; }
          footer a:hover { text-decoration: underline; }
          .footer-contact, .footer-contact a, .footer-contact a:hover { color: #000; }
-         .background-music-control { position: fixed; right: 16px; bottom: 16px; z-index: 1000; display: flex; align-items: center; gap: 9px; padding: 8px 12px; border: 1px solid var(--gold); border-radius: 999px; background: rgba(var(--navy-rgb), 0.96); box-shadow: 0 4px 16px rgba(var(--navy-rgb), 0.28); }
-         .background-music-control button { border: 0; border-radius: 999px; padding: 8px 13px; color: white; background: var(--royal-blue); font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; }
-         .background-music-control button:hover { background: var(--secondary); }
-         .background-music-control button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
          .social-icon { width: 1.25em; height: 1.25em; vertical-align: -0.25em; margin-right: 6px; }
          .social-follow { margin-top: 22px; padding: 22px 16px; background: var(--card-shine); border: 1px solid var(--border-accent); border-radius: 14px; box-shadow: 0 6px 18px rgba(var(--navy-rgb), 0.1); }
          .social-follow h3 { margin: 0 0 6px; color: var(--navy); }
@@ -220,7 +216,6 @@
          .social-buttons { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
          .social-buttons .btn { display: inline-flex; align-items: center; background: #ffffff; color: var(--navy); border: 2px solid var(--border-accent); }
          .social-buttons .btn:hover { background: var(--light-accent); color: var(--navy); }
-         .music-status { color: var(--gold-light); font-size: 0.78rem; }
          @media (max-width: 768px) {
              header { flex-direction: column; gap: 10px; text-align: center; }
              .nav-dropdown-menu { left: 50%; transform: translateX(-50%); }
@@ -229,9 +224,4 @@
              .hero-copy { margin: 0 auto; }
              .hero-badges, .hero-buttons { justify-content: center; }
              .hero h2 { font-size: 2.1rem; }
-         }
-         @media (max-width: 480px) {
-             .background-music-control { right: 10px; bottom: 10px; gap: 6px; padding: 6px 8px; }
-             .background-music-control button { padding: 7px 10px; }
-             .music-status { font-size: 0.7rem; }
          }
