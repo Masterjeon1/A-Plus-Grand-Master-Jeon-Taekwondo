@@ -69,7 +69,8 @@
          .instructor-intro { display: flex; flex-direction: column; justify-content: center; align-items: center; }
          .instructor-intro p { align-self: stretch; }
          .instructor-intro .shop-btn { background: var(--primary); }
-         .about-grid > #our-instructor > .shop-btn { display: table; margin-left: auto; margin-right: auto; }
+         #our-instructor .instructor-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 0 26px 20px; }
+         #our-instructor .instructor-actions .disclosure-cta { margin-top: 0; }
          .about-grid > #leadership-program > .shop-btn { display: table; margin-left: auto; margin-right: auto; }
          .instructor-intro .shop-btn:hover { background: var(--primary-dark); }
          .leader-profile-photo { display: block; width: 140px; height: 140px; margin: 0 auto 14px; border-radius: 0; object-fit: cover; object-position: center top; }
@@ -368,11 +369,13 @@
                 <summary>
                     <h3>Our Instructor</h3>
                     <p>Our school is shaped by generations of practice, dedicated teaching, and a deep respect for the art of Taekwondo.</p>
-                    <span class="disclosure-cta">More info — click here</span>
                 </summary>
+                <div class="instructor-actions">
+                    <span class="disclosure-cta">More info — click here</span>
+                    <a href="#instructors" class="shop-btn">Meet Our Instructors</a>
+                </div>
                 <p class="disclosure-description">Since our founding in 2002, we have been guided by a commitment to authentic lineage, thoughtful instruction, and the understanding that true growth takes time. As a family-run dojang, we take a personal approach to teaching and community—creating a welcoming environment where we know every student by name and support and guide them with intention throughout their martial arts journey.</p>
                 <p>Our instructors include Master James Pappas, Master Sydney P., Master Fuscaldo, Master Joseph Chan, and Master Kevin Doyle.</p>
-                <a href="#instructors" class="shop-btn">Meet Our Instructors</a>
             </details>
             <details class="card instructor-intro about-disclosure" id="leadership-program">
                 <summary>
