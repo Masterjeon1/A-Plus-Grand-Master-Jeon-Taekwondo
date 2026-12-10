@@ -381,9 +381,13 @@ footer {
         padding-left: 0;
     }
 
-    .hero-slide-dad .hero-slide-image,
+    .hero-slide-dad .hero-slide-image {
+        transform: translateY(40px);
+    }
+
     .hero-slide:nth-child(2) .hero-slide-image {
-        transform: translateY(200px);
+        object-position: center top;
+        transform: translateY(145px);
     }
 
     .top-bar {
@@ -432,5 +436,15 @@ footer {
 
     .section {
         padding: 58px 20px;
+    }
+}
+
+@media (max-width: 340px) {
+    .hero-slide-dad .hero-slide-image {
+        transform: translateY(60px);
+    }
+
+    .hero-slide:nth-child(2) .hero-slide-image {
+        transform: translateY(215px);
     }
 }
