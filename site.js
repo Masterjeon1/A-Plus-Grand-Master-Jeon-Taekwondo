@@ -100,7 +100,7 @@
                 aboutOpenedByHover = false;
             }, { passive: true });
 
-            const revealableSectionIds = new Set(['black-belt-leaders']);
+            const revealableSectionIds = new Set();
 
             function showSelectedSection(id) {
                 revealableSectionIds.forEach(sectionId => {
