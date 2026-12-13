@@ -81,6 +81,7 @@
           .instructor-profile-disclosure > summary::after { content: "⌄"; position: absolute; left: 50%; bottom: 0; display: grid; width: 30px; height: 30px; place-items: center; border: 1px solid var(--border-accent); border-radius: 50%; background: var(--light-accent); color: var(--navy); font-size: 1.15rem; line-height: 1; transform: translateX(-50%); transition: transform 0.2s ease, background 0.2s ease; }
           .instructor-profile-disclosure > summary:hover::after { background: var(--gold-light); }
           .instructor-profile-disclosure[open] > summary::after { transform: translateX(-50%) rotate(180deg); }
+          .instructor-profile-disclosure > summary p { margin: 10px 0 0; color: var(--muted); line-height: 1.5; }
           .instructor-profile-disclosure > p { margin: 16px 0 0; color: var(--muted); line-height: 1.65; text-align: left; }
          .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 25px; }
          .promo-card { background: linear-gradient(145deg, #ffffff 0%, var(--light) 100%); border: 2px solid var(--secondary); border-radius: 10px; padding: 25px; box-shadow: 0 8px 25px rgba(var(--navy-rgb), 0.1); text-align: center; transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease; }
