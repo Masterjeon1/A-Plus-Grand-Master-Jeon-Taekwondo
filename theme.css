@@ -382,7 +382,15 @@ footer {
     }
 
     .hero-slide-dad .hero-slide-image {
+        align-self: flex-start;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
         transform: translateY(85px);
+        -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent), linear-gradient(to bottom, black 80%, transparent);
+        mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent), linear-gradient(to bottom, black 80%, transparent);
+        -webkit-mask-composite: source-in;
+        mask-composite: intersect;
     }
 
     .hero-slide:nth-child(2) .hero-slide-image {
