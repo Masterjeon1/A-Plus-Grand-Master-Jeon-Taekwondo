@@ -31,7 +31,7 @@
             function startSlideshow() {
                 slideshowToggle.textContent = 'Pause slideshow';
                 clearInterval(slideshowTimer);
-                slideshowTimer = setInterval(advanceSlide, 2000);
+                slideshowTimer = setInterval(advanceSlide, 3000);
             }
 
             if (slideshow && slides && slideshowToggle) {
