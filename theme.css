@@ -383,10 +383,10 @@ footer {
 
     .hero-slide-dad .hero-slide-image {
         align-self: flex-start;
-        width: 100%;
+        width: min(75%, 320px);
         max-width: 100%;
         height: auto;
-        transform: translateY(85px);
+        transform: translateY(195px);
         -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent), linear-gradient(to bottom, black 80%, transparent);
         mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent), linear-gradient(to bottom, black 80%, transparent);
         -webkit-mask-composite: source-in;
@@ -449,7 +449,7 @@ footer {
 
 @media (max-width: 340px) {
     .hero-slide-dad .hero-slide-image {
-        transform: translateY(105px);
+        transform: translateY(285px);
     }
 
     .hero-slide:nth-child(2) .hero-slide-image {
