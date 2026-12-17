@@ -387,7 +387,8 @@ footer {
         width: 100%;
         max-width: 100%;
         height: auto;
-        transform: translateY(195px);
+        transform: translateY(195px) scale(1.44);
+        transform-origin: top center;
         -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent), linear-gradient(to bottom, black 80%, transparent);
         mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent), linear-gradient(to bottom, black 80%, transparent);
         -webkit-mask-composite: source-in;
@@ -450,7 +451,7 @@ footer {
 
 @media (max-width: 340px) {
     .hero-slide-dad .hero-slide-image {
-        transform: translateY(285px);
+        transform: translateY(285px) scale(1.44);
     }
 
     .hero-slide:nth-child(2) .hero-slide-image {
