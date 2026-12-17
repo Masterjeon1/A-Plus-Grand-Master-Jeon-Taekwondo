@@ -377,10 +377,6 @@ footer {
 }
 
 @media (max-width: 600px) {
-    .hero-slide-dad {
-        padding-left: 0;
-    }
-
     .hero-slide:nth-child(4),
     .hero-slide:nth-child(6) {
         padding-left: 0;
@@ -388,7 +384,7 @@ footer {
 
     .hero-slide-dad .hero-slide-image {
         align-self: flex-start;
-        width: min(75%, 320px);
+        width: 100%;
         max-width: 100%;
         height: auto;
         transform: translateY(195px);
