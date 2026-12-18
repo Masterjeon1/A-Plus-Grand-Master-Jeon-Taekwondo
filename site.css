@@ -233,6 +233,8 @@
          .social-buttons .btn { display: inline-flex; align-items: center; background: #ffffff; color: var(--navy); border: 2px solid var(--border-accent); }
          .social-buttons .btn:hover { background: var(--light-accent); color: var(--navy); }
          @media (max-width: 768px) {
+             .hero .hero-eyebrow span { display: block; }
+             .hero .hero-eyebrow { text-align: center; }
              #signup { scroll-margin-top: 155px; }
              .contact-container { grid-template-columns: 1fr; }
              .form-box { order: -1; }
