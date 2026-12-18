@@ -233,6 +233,9 @@
          .social-buttons .btn { display: inline-flex; align-items: center; background: #ffffff; color: var(--navy); border: 2px solid var(--border-accent); }
          .social-buttons .btn:hover { background: var(--light-accent); color: var(--navy); }
          @media (max-width: 768px) {
+             #signup { scroll-margin-top: 155px; }
+             .contact-container { grid-template-columns: 1fr; }
+             .form-box { order: -1; }
              header { flex-direction: column; gap: 10px; text-align: center; }
              .nav-dropdown-menu { left: 50%; transform: translateX(-50%); }
              .form-row { grid-template-columns: 1fr; }
