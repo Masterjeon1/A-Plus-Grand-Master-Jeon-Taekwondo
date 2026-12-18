@@ -89,7 +89,9 @@
          .promo-tag { display: inline-block; background: linear-gradient(135deg, var(--secondary) 0%, var(--navy) 100%); color: white; font-size: 0.78rem; font-weight: bold; text-transform: uppercase; padding: 7px 12px; border-radius: 12px; margin-bottom: 12px; }
          .offer-counter { display: flex; align-items: center; gap: 12px; margin: 18px 0; padding: 14px; border: 1px solid var(--gold); border-radius: 10px; background: var(--gold-light); color: var(--navy); }
          .promo-card .offer-counter { justify-content: center; }
-         .offer-counter-number { display: grid; flex: 0 0 54px; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: var(--navy); color: var(--gold-light); font-size: 1.75rem; font-weight: 800; }
+         .offer-counter-number { display: grid; flex: 0 0 54px; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: var(--navy); color: var(--gold-light); font-size: 1.75rem; font-weight: 800; animation: offer-counter-flash 1.2s ease-in-out infinite; }
+         @keyframes offer-counter-flash { 0%, 100% { background: var(--navy); color: var(--gold-light); box-shadow: 0 0 0 0 rgba(var(--gold-rgb), 0); } 50% { background: var(--gold); color: var(--navy); box-shadow: 0 0 18px 4px rgba(var(--gold-rgb), 0.75); } }
+         @media (prefers-reduced-motion: reduce) { .offer-counter-number { animation: none; } }
          .offer-counter-label { font-weight: 700; line-height: 1.3; }
          .private-lesson-intro { max-width: 900px; margin: 0 auto 28px; color: var(--muted); text-align: center; }
          .private-lesson-intro h3 { margin: 0 0 14px; color: var(--navy); font-size: clamp(1.35rem, 3vw, 1.75rem); }
