@@ -377,6 +377,10 @@ footer {
 }
 
 @media (max-width: 600px) {
+    .home-header {
+        position: static;
+    }
+
     .hero-slide:nth-child(4),
     .hero-slide:nth-child(6) {
         padding-left: 0;
